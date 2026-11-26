@@ -1,0 +1,537 @@
+fileFormatVersion: 2
+guid: 350637f6b29498344bf0ec3d1aa3de82
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5269463885557799457
+    second: Purple Eldritch Cave Sprite Sheet_0
+  - first:
+      213: -9085080807143555494
+    second: Purple Eldritch Cave Sprite Sheet_1
+  - first:
+      213: -5454092691476992214
+    second: Purple Eldritch Cave Sprite Sheet_2
+  - first:
+      213: -265982092082983310
+    second: Purple Eldritch Cave Sprite Sheet_3
+  - first:
+      213: -114696492595041338
+    second: Purple Eldritch Cave Sprite Sheet_4
+  - first:
+      213: 4258031332976318204
+    second: Purple Eldritch Cave Sprite Sheet_5
+  - first:
+      213: 678317390197296496
+    second: Purple Eldritch Cave Sprite Sheet_6
+  - first:
+      213: 6763888226878990093
+    second: Purple Eldritch Cave Sprite Sheet_7
+  - first:
+      213: -8285696461373785533
+    second: Purple Eldritch Cave Sprite Sheet_8
+  - first:
+      213: -6720159253544599970
+    second: Purple Eldritch Cave Sprite Sheet_9
+  - first:
+      213: 3907227185327654757
+    second: Purple Eldritch Cave Sprite Sheet_10
+  - first:
+      213: -1888581044743957323
+    second: Purple Eldritch Cave Sprite Sheet_11
+  - first:
+      213: -117318873052315284
+    second: Purple Eldritch Cave Sprite Sheet_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Purple Eldritch Cave Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 767
+        width: 383
+        height: 257
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5e390d38a1fd6b0800000000000000
+      internalID: -5269463885557799457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Eldritch Cave Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 511
+        width: 383
+        height: 257
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e3d76042f4be180800000000000000
+      internalID: -9085080807143555494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Eldritch Cave Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 766
+        width: 373
+        height: 258
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2fa578189b2f44b0800000000000000
+      internalID: -5454092691476992214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Eldritch Cave Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 765
+        width: 391
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e47cc42ba0f4cf0800000000000000
+      internalID: -265982092082983310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Eldritch Cave Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 511
+        width: 379
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cba3edc524886ef0800000000000000
+      internalID: -114696492595041338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Eldritch Cave Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 509
+        width: 383
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf65984ffe0971b30800000000000000
+      internalID: 4258031332976318204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Eldritch Cave Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 509
+        width: 386
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d0eaf821ed96900800000000000000
+      internalID: 678317390197296496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Eldritch Cave Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 254
+        width: 381
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07a19771882edd50800000000000000
+      internalID: 6763888226878990093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Eldritch Cave Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 255
+        width: 381
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34aba17c7fa430d80800000000000000
+      internalID: -8285696461373785533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Eldritch Cave Sprite Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 252
+        width: 389
+        height: 255
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e7b6a83c23db2a0800000000000000
+      internalID: -6720159253544599970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Eldritch Cave Sprite Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 375
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56744367c62493630800000000000000
+      internalID: 3907227185327654757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Eldritch Cave Sprite Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 0
+        width: 389
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b41082cb896ac5e0800000000000000
+      internalID: -1888581044743957323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Eldritch Cave Sprite Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 0
+        width: 374
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6184464b133f5ef0800000000000000
+      internalID: -117318873052315284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Eldritch Cave Sprite Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 779
+        width: 370
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9af03243566b6844b94a772a656d5aae
+      internalID: -1168170759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Eldritch Cave Sprite Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 255
+        width: 372
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6241e2c43ad41b4d854bf087ffe0578
+      internalID: -2045036771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Eldritch Cave Sprite Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 9
+        width: 371
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95700be4148adfe4baba04023260c878
+      internalID: 542341360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: aaaba313e69177248ad289f9c5f48a8c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Purple Eldritch Cave Sprite Sheet_0: -5269463885557799457
+      Purple Eldritch Cave Sprite Sheet_1: -9085080807143555494
+      Purple Eldritch Cave Sprite Sheet_10: 3907227185327654757
+      Purple Eldritch Cave Sprite Sheet_11: -1888581044743957323
+      Purple Eldritch Cave Sprite Sheet_12: -117318873052315284
+      Purple Eldritch Cave Sprite Sheet_13: -1168170759
+      Purple Eldritch Cave Sprite Sheet_14: -2045036771
+      Purple Eldritch Cave Sprite Sheet_15: 542341360
+      Purple Eldritch Cave Sprite Sheet_2: -5454092691476992214
+      Purple Eldritch Cave Sprite Sheet_3: -265982092082983310
+      Purple Eldritch Cave Sprite Sheet_4: -114696492595041338
+      Purple Eldritch Cave Sprite Sheet_5: 4258031332976318204
+      Purple Eldritch Cave Sprite Sheet_6: 678317390197296496
+      Purple Eldritch Cave Sprite Sheet_7: 6763888226878990093
+      Purple Eldritch Cave Sprite Sheet_8: -8285696461373785533
+      Purple Eldritch Cave Sprite Sheet_9: -6720159253544599970
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

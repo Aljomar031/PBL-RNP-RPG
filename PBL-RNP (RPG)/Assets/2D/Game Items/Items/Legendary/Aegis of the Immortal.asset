@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c4a988aa1694514f8d6e76bf1b817ae, type: 3}
+  m_Name: Aegis of the Immortal
+  m_EditorClassIdentifier: Assembly-CSharp::Revitalization.Items.ItemData
+  itemId: 032
+  itemName: Aegis of the Immortal
+  description: Adds 12 Armor (AR), 12 Magic Resist (MR), and reflects 30% of incoming
+    damage through Thorns. Reduces Speed by 3 and applies Grievous Wounds to attackers,
+    reducing their healing received by 40%.
+  icon: {fileID: 21300000, guid: 994ae983662e4475ac2a00b1c98c3591, type: 3}
+  type: 1
+  rarity: 5
+  bonusAD: 0
+  bonusAP: 0
+  bonusAR: 12
+  bonusMR: 12
+  bonusSpeed: -3
+  bonusMaxMana: 0
+  bonusManaRegen: 0
+  bonusHealPct: 0
+  damageReflectPct: 0.3
+  appliesGrievousWoundsOnHit: 0
+  appliesGrievousWoundsWhenHit: 1
+  grievousWoundsCutPct: 0.4
+  statusDurationTurns: 2

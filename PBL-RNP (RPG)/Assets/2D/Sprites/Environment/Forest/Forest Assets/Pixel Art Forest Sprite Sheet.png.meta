@@ -1,0 +1,2491 @@
+fileFormatVersion: 2
+guid: bc86361bc18e11842ae3199f677747e7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7840576956991825096
+    second: Pixel Art Forest Sprite Sheet_0
+  - first:
+      213: 4386746142310989745
+    second: Pixel Art Forest Sprite Sheet_1
+  - first:
+      213: -457835484906196348
+    second: Pixel Art Forest Sprite Sheet_2
+  - first:
+      213: 9099551498262130617
+    second: Pixel Art Forest Sprite Sheet_3
+  - first:
+      213: 5482873603603694844
+    second: Pixel Art Forest Sprite Sheet_4
+  - first:
+      213: 2087045918641531017
+    second: Pixel Art Forest Sprite Sheet_5
+  - first:
+      213: 4061304000352164221
+    second: Pixel Art Forest Sprite Sheet_6
+  - first:
+      213: -2863350313601876395
+    second: Pixel Art Forest Sprite Sheet_7
+  - first:
+      213: -815426965319572911
+    second: Pixel Art Forest Sprite Sheet_8
+  - first:
+      213: -2003840703109045728
+    second: Pixel Art Forest Sprite Sheet_9
+  - first:
+      213: -968578110746577608
+    second: Pixel Art Forest Sprite Sheet_10
+  - first:
+      213: 4899097991726372413
+    second: Pixel Art Forest Sprite Sheet_11
+  - first:
+      213: -6973526007936865446
+    second: Pixel Art Forest Sprite Sheet_12
+  - first:
+      213: 3331562738647247435
+    second: Pixel Art Forest Sprite Sheet_13
+  - first:
+      213: 8056596298673750560
+    second: Pixel Art Forest Sprite Sheet_14
+  - first:
+      213: 5402107309231589040
+    second: Pixel Art Forest Sprite Sheet_15
+  - first:
+      213: -201874974094611452
+    second: Pixel Art Forest Sprite Sheet_16
+  - first:
+      213: -3262832244406599772
+    second: Pixel Art Forest Sprite Sheet_17
+  - first:
+      213: -4736158302042831029
+    second: Pixel Art Forest Sprite Sheet_18
+  - first:
+      213: -2432434015421405093
+    second: Pixel Art Forest Sprite Sheet_19
+  - first:
+      213: 2616251822390877703
+    second: Pixel Art Forest Sprite Sheet_20
+  - first:
+      213: 1153605705153620764
+    second: Pixel Art Forest Sprite Sheet_21
+  - first:
+      213: 3853105394810203274
+    second: Pixel Art Forest Sprite Sheet_22
+  - first:
+      213: -4854679798737997540
+    second: Pixel Art Forest Sprite Sheet_23
+  - first:
+      213: -7331458762323044605
+    second: Pixel Art Forest Sprite Sheet_24
+  - first:
+      213: -6392799684848111471
+    second: Pixel Art Forest Sprite Sheet_25
+  - first:
+      213: -7896703921300387575
+    second: Pixel Art Forest Sprite Sheet_26
+  - first:
+      213: 4621293048793558807
+    second: Pixel Art Forest Sprite Sheet_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 634
+        width: 249
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b936c7ccca03390800000000000000
+      internalID: -7840576956991825096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 641
+        width: 171
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bff24cdf5ad0ec30800000000000000
+      internalID: 4386746142310989745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 676
+        width: 144
+        height: 171
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482f89c5d0175a9f0800000000000000
+      internalID: -457835484906196348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 643
+        width: 199
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bfa94d40e9184e70800000000000000
+      internalID: 9099551498262130617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 644
+        width: 159
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf40a233e74171c40800000000000000
+      internalID: 5482873603603694844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 641
+        width: 144
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988ae82943da6fc10800000000000000
+      internalID: 2087045918641531017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 447
+        width: 179
+        height: 196
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d791dd97876ac5830800000000000000
+      internalID: 4061304000352164221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 638
+        width: 225
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55eb14a7f065348d0800000000000000
+      internalID: -2863350313601876395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 351
+        width: 126
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1522adfce750fa4f0800000000000000
+      internalID: -815426965319572911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 448
+        width: 248
+        height: 173
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02267b05f7de034e0800000000000000
+      internalID: -2003840703109045728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 350
+        width: 106
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8353bbb075bee82f0800000000000000
+      internalID: -968578110746577608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 347
+        width: 118
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d361eacbaa71df340800000000000000
+      internalID: 4899097991726372413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 634
+        width: 192
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ba9f80b0f093f90800000000000000
+      internalID: -6973526007936865446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 636
+        width: 188
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a2fffc8a61c3e20800000000000000
+      internalID: 3331562738647247435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 352
+        width: 106
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0220d21e5a7cecf60800000000000000
+      internalID: 8056596298673750560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 455
+        width: 157
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b64a45e9f328fa40800000000000000
+      internalID: 5402107309231589040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 263
+        width: 135
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40cac08d7cbc23df0800000000000000
+      internalID: -201874974094611452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 451
+        width: 170
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af34766c5718b2d0800000000000000
+      internalID: -3262832244406599772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 455
+        width: 146
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4748b61e19c54eb0800000000000000
+      internalID: -4736158302042831029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 453
+        width: 139
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58ea3b86224e3ed0800000000000000
+      internalID: -2432434015421405093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 455
+        width: 176
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e9394cb2bce4420800000000000000
+      internalID: 2616251822390877703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 458
+        width: 146
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1bab8ad64e620010800000000000000
+      internalID: 1153605705153620764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 455
+        width: 114
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8cadc321faf87530800000000000000
+      internalID: 3853105394810203274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 452
+        width: 142
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11f4f9b176b0acb0800000000000000
+      internalID: -4854679798737997540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 308
+        width: 210
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3075f42791d614a90800000000000000
+      internalID: -7331458762323044605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 318
+        width: 148
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1903660ae863847a0800000000000000
+      internalID: -6392799684848111471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 319
+        width: 146
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 909c4724f95496290800000000000000
+      internalID: -7896703921300387575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 319
+        width: 161
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f62501b81222040800000000000000
+      internalID: 4621293048793558807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 360
+        width: 97
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08e71916b5f6a2848862890ffe010c84
+      internalID: -1362387132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 353
+        width: 137
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2f91f2552dcef34aa1a1f1e29b56dc6
+      internalID: 1000356890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 355
+        width: 113
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e40ce5d9107ddd04f959ffa95004df1c
+      internalID: 135000193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 354
+        width: 117
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c97503764081a16479639e43e0a3c430
+      internalID: 187475549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 195
+        width: 145
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9aa04a3914eb58241b3f2d2782d94de9
+      internalID: -371552295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 199
+        width: 130
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7a36c25412fbd9429039ae84984a686
+      internalID: 150269912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 203
+        width: 136
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c065c58f649f904d846eecab5231181
+      internalID: 21036036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 209
+        width: 139
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef329ab0933d5eb47971fe48e03f7392
+      internalID: 197126010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 200
+        width: 101
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a10fa2a81a5504145b292f598bccdbb6
+      internalID: 761356866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 285
+        width: 74
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8e484bb04792274f886b02d11d0f6f2
+      internalID: -730820820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 283
+        width: 76
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d651a772bc9355c46b85fd199e16b73d
+      internalID: -158378091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 284
+        width: 72
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc02f9a611da3af40b2aebb58e85ab98
+      internalID: -1631124358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 283
+        width: 95
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cae542a96811f264daa0bc495eccd2b1
+      internalID: 118981558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 204
+        width: 111
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82b4df59c2330b747a84f4a6c6c021c9
+      internalID: -1748644037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 202
+        width: 114
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcb0bcb4c47dfd049bc27f7de288f06f
+      internalID: 1595857494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 202
+        width: 113
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f9cc60f8a2d85b47864026b166b0c86
+      internalID: 995071483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 208
+        width: 98
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6d627f1ebfc3424a95172a8304853dc
+      internalID: -204003267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_45
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 213
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 348af84f3fb372d409c936e1ade4fd49
+      internalID: -599026082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_46
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 210
+        width: 76
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95064a550045c9843b5eff979a8098c1
+      internalID: 17158243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_47
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 207
+        width: 70
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69959652c643834498a8ffa0d36a7936
+      internalID: -1961325990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_48
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 211
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d76c158fb2ef1344bbf32ce2feb93caf
+      internalID: 1825464146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_49
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 214
+        width: 68
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 536574e5278eca145a6cb22216ddb460
+      internalID: -2094926277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_50
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 213
+        width: 59
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1c8c22c019358c4598362ad1da15c52
+      internalID: -1670052142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_51
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 133
+        width: 73
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee1ea6fe6841d09498ef517063036751
+      internalID: -658533453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_52
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 143
+        width: 85
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a92304fb175d7814bb18d1edb7db1f0c
+      internalID: 1169295671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_53
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 141
+        width: 90
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20f4a8a6794b83b48acfffd63aa8e693
+      internalID: -1846922450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_54
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 145
+        width: 78
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee3e0dacb7cdae341b50ba285ab355a5
+      internalID: 1881837309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_55
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 139
+        width: 74
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5707ab5bb320ccd45a83570a6f54652d
+      internalID: -1004505779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_56
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 146
+        width: 72
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78c21040414bfb949b54bc8189290e62
+      internalID: 1355757930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_57
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 141
+        width: 67
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8540f39d10dc7a7468eb749a90b52f65
+      internalID: 1959042894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_58
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 144
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6554533e955efa48b0160b28f3dfbf0
+      internalID: 1025589589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_59
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 145
+        width: 71
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42737e6417ee208429c1d31374250ada
+      internalID: -1574748400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_60
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 146
+        width: 64
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19ea1f6b748ed8e48b483e87eb1cd270
+      internalID: -291514916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_61
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 144
+        width: 65
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96788fbbb83bebc4ba5920de47dcfe29
+      internalID: 1243963005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_62
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 146
+        width: 60
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf5f524812bc64a438cce2e512c66d44
+      internalID: -1186384221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_63
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 146
+        width: 63
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc3c17255e51df94297570f94a796404
+      internalID: -734795608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_64
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 147
+        width: 58
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cc4e67e3a854e84eac7e6146973c8e0
+      internalID: -1945439342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_65
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 142
+        width: 67
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9202ca98c48c67499c41a0d323b2e3f
+      internalID: 240172928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_66
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 142
+        width: 65
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2bf12a2b57cb434ab06ffb024341404
+      internalID: -1507648561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_67
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 146
+        width: 55
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce3db76678fb8404bbc6c534f558dc8f
+      internalID: 385828459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_68
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 145
+        width: 53
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac33b320fedcdd24c81667bfc6164e0c
+      internalID: 823043309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_69
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 77
+        width: 68
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b9e14a7098a2bb4a82fc589dbd8cd13
+      internalID: 2082413894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_70
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 77
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61dca7eb35437c849ab37b7fdd3a52cc
+      internalID: -1647827683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_71
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 80
+        width: 76
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d4d15723d46c934b93d364b84b279dc
+      internalID: 1596973316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_72
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 78
+        width: 78
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2135da2a4638d046b76e997f634192c
+      internalID: -1130488121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_73
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 78
+        width: 74
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abc2d7c35e8cd1f46a2daab4779d5498
+      internalID: -874856482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_74
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 88
+        width: 64
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb94ff11ca1eada4290903196bcb736d
+      internalID: 1595328870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_75
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 85
+        width: 73
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6103fa5189625824fbc2cc06a1855e9e
+      internalID: 611637799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_76
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 84
+        width: 78
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 800cc0146f1b2b341b70cd44de249f91
+      internalID: -806579674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_77
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 85
+        width: 80
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 158fcd405d8e18647820edc3c4e830eb
+      internalID: 478676143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_78
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 85
+        width: 68
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c97a59781d83ba743bbd74e55df539fe
+      internalID: -342738441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_79
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 85
+        width: 84
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d896e7c48f1ff5b4aa39d5c97fa70c6f
+      internalID: -1555324996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_80
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 87
+        width: 82
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04e259fb3b92a134d8d7ad2897d2a8b4
+      internalID: 972231147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_81
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 84
+        width: 56
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 768da859b6ff21748ab35afb3bdf4dc8
+      internalID: -1516622229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_82
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 89
+        width: 62
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecc20033460ceb746a542b0829820aaa
+      internalID: -815079346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_83
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 88
+        width: 54
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a94f94ad6d3f1104987862c91df32f33
+      internalID: -1557924152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_84
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 91
+        width: 60
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79a4ede365b26004cbef2c3b10615db8
+      internalID: -1976631136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_85
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 90
+        width: 67
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bf3fab42129af54aabd13ea5d467171
+      internalID: -17271176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_86
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 16
+        width: 77
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e31a1481004fca42bff7962ab2d157d
+      internalID: -968071996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_87
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 14
+        width: 88
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fca2c2bff73ffca4a91951b3e72bd0d9
+      internalID: -629347680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_88
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 12
+        width: 78
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba8dd34de66a8fd48b7a2cb4ee0a22bb
+      internalID: 362409375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_89
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 20
+        width: 75
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f348b722f718e4840b0b7a78b7c56480
+      internalID: -517193337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_90
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 19
+        width: 99
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f923f6f1fed5fdc43a1466ee4b8a0fb4
+      internalID: -1755848169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_91
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 13
+        width: 136
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20589373e57a97b44ac057f1131f11cb
+      internalID: 1404927905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_92
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 16
+        width: 71
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc38dba96c061834a926028fc412a8fa
+      internalID: -1053268625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_93
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 17
+        width: 66
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e210ab4a778f0bd47b5f0a790480deea
+      internalID: -351025006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_94
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 16
+        width: 92
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc42e8ba31c27064fada5908380fa8db
+      internalID: -756943452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_95
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 17
+        width: 111
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c84da8f1819dbfc4d86ba2dda03b1e53
+      internalID: -663369233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_96
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 18
+        width: 154
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef54fdb874f22b64c80fd6f2596776d8
+      internalID: 5383096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_97
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 21
+        width: 51
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b89eaf9e1f1f3f84bad69d616972da3d
+      internalID: -691028609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Forest Sprite Sheet_98
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 14
+        width: 162
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7bb5661f9f53e14eb5a085bba221548
+      internalID: -466958803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 39e7b0896de997349928ec93d5b459ac
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Art Forest Sprite Sheet_0: -7840576956991825096
+      Pixel Art Forest Sprite Sheet_1: 4386746142310989745
+      Pixel Art Forest Sprite Sheet_10: -968578110746577608
+      Pixel Art Forest Sprite Sheet_11: 4899097991726372413
+      Pixel Art Forest Sprite Sheet_12: -6973526007936865446
+      Pixel Art Forest Sprite Sheet_13: 3331562738647247435
+      Pixel Art Forest Sprite Sheet_14: 8056596298673750560
+      Pixel Art Forest Sprite Sheet_15: 5402107309231589040
+      Pixel Art Forest Sprite Sheet_16: -201874974094611452
+      Pixel Art Forest Sprite Sheet_17: -3262832244406599772
+      Pixel Art Forest Sprite Sheet_18: -4736158302042831029
+      Pixel Art Forest Sprite Sheet_19: -2432434015421405093
+      Pixel Art Forest Sprite Sheet_2: -457835484906196348
+      Pixel Art Forest Sprite Sheet_20: 2616251822390877703
+      Pixel Art Forest Sprite Sheet_21: 1153605705153620764
+      Pixel Art Forest Sprite Sheet_22: 3853105394810203274
+      Pixel Art Forest Sprite Sheet_23: -4854679798737997540
+      Pixel Art Forest Sprite Sheet_24: -7331458762323044605
+      Pixel Art Forest Sprite Sheet_25: -6392799684848111471
+      Pixel Art Forest Sprite Sheet_26: -7896703921300387575
+      Pixel Art Forest Sprite Sheet_27: 4621293048793558807
+      Pixel Art Forest Sprite Sheet_28: -1362387132
+      Pixel Art Forest Sprite Sheet_29: 1000356890
+      Pixel Art Forest Sprite Sheet_3: 9099551498262130617
+      Pixel Art Forest Sprite Sheet_30: 135000193
+      Pixel Art Forest Sprite Sheet_31: 187475549
+      Pixel Art Forest Sprite Sheet_32: -371552295
+      Pixel Art Forest Sprite Sheet_33: 150269912
+      Pixel Art Forest Sprite Sheet_34: 21036036
+      Pixel Art Forest Sprite Sheet_35: 197126010
+      Pixel Art Forest Sprite Sheet_36: 761356866
+      Pixel Art Forest Sprite Sheet_37: -730820820
+      Pixel Art Forest Sprite Sheet_38: -158378091
+      Pixel Art Forest Sprite Sheet_39: -1631124358
+      Pixel Art Forest Sprite Sheet_4: 5482873603603694844
+      Pixel Art Forest Sprite Sheet_40: 118981558
+      Pixel Art Forest Sprite Sheet_41: -1748644037
+      Pixel Art Forest Sprite Sheet_42: 1595857494
+      Pixel Art Forest Sprite Sheet_43: 995071483
+      Pixel Art Forest Sprite Sheet_44: -204003267
+      Pixel Art Forest Sprite Sheet_45: -599026082
+      Pixel Art Forest Sprite Sheet_46: 17158243
+      Pixel Art Forest Sprite Sheet_47: -1961325990
+      Pixel Art Forest Sprite Sheet_48: 1825464146
+      Pixel Art Forest Sprite Sheet_49: -2094926277
+      Pixel Art Forest Sprite Sheet_5: 2087045918641531017
+      Pixel Art Forest Sprite Sheet_50: -1670052142
+      Pixel Art Forest Sprite Sheet_51: -658533453
+      Pixel Art Forest Sprite Sheet_52: 1169295671
+      Pixel Art Forest Sprite Sheet_53: -1846922450
+      Pixel Art Forest Sprite Sheet_54: 1881837309
+      Pixel Art Forest Sprite Sheet_55: -1004505779
+      Pixel Art Forest Sprite Sheet_56: 1355757930
+      Pixel Art Forest Sprite Sheet_57: 1959042894
+      Pixel Art Forest Sprite Sheet_58: 1025589589
+      Pixel Art Forest Sprite Sheet_59: -1574748400
+      Pixel Art Forest Sprite Sheet_6: 4061304000352164221
+      Pixel Art Forest Sprite Sheet_60: -291514916
+      Pixel Art Forest Sprite Sheet_61: 1243963005
+      Pixel Art Forest Sprite Sheet_62: -1186384221
+      Pixel Art Forest Sprite Sheet_63: -734795608
+      Pixel Art Forest Sprite Sheet_64: -1945439342
+      Pixel Art Forest Sprite Sheet_65: 240172928
+      Pixel Art Forest Sprite Sheet_66: -1507648561
+      Pixel Art Forest Sprite Sheet_67: 385828459
+      Pixel Art Forest Sprite Sheet_68: 823043309
+      Pixel Art Forest Sprite Sheet_69: 2082413894
+      Pixel Art Forest Sprite Sheet_7: -2863350313601876395
+      Pixel Art Forest Sprite Sheet_70: -1647827683
+      Pixel Art Forest Sprite Sheet_71: 1596973316
+      Pixel Art Forest Sprite Sheet_72: -1130488121
+      Pixel Art Forest Sprite Sheet_73: -874856482
+      Pixel Art Forest Sprite Sheet_74: 1595328870
+      Pixel Art Forest Sprite Sheet_75: 611637799
+      Pixel Art Forest Sprite Sheet_76: -806579674
+      Pixel Art Forest Sprite Sheet_77: 478676143
+      Pixel Art Forest Sprite Sheet_78: -342738441
+      Pixel Art Forest Sprite Sheet_79: -1555324996
+      Pixel Art Forest Sprite Sheet_8: -815426965319572911
+      Pixel Art Forest Sprite Sheet_80: 972231147
+      Pixel Art Forest Sprite Sheet_81: -1516622229
+      Pixel Art Forest Sprite Sheet_82: -815079346
+      Pixel Art Forest Sprite Sheet_83: -1557924152
+      Pixel Art Forest Sprite Sheet_84: -1976631136
+      Pixel Art Forest Sprite Sheet_85: -17271176
+      Pixel Art Forest Sprite Sheet_86: -968071996
+      Pixel Art Forest Sprite Sheet_87: -629347680
+      Pixel Art Forest Sprite Sheet_88: 362409375
+      Pixel Art Forest Sprite Sheet_89: -517193337
+      Pixel Art Forest Sprite Sheet_9: -2003840703109045728
+      Pixel Art Forest Sprite Sheet_90: -1755848169
+      Pixel Art Forest Sprite Sheet_91: 1404927905
+      Pixel Art Forest Sprite Sheet_92: -1053268625
+      Pixel Art Forest Sprite Sheet_93: -351025006
+      Pixel Art Forest Sprite Sheet_94: -756943452
+      Pixel Art Forest Sprite Sheet_95: -663369233
+      Pixel Art Forest Sprite Sheet_96: 5383096
+      Pixel Art Forest Sprite Sheet_97: -691028609
+      Pixel Art Forest Sprite Sheet_98: -466958803
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

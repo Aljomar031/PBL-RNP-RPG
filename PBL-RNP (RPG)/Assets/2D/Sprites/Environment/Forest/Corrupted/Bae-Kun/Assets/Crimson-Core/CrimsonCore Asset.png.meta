@@ -1,0 +1,1248 @@
+fileFormatVersion: 2
+guid: 6a6f52298b8f1d5429b9e38a5fadbe88
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2843498522394333407
+    second: CrimsonCore Asset_0
+  - first:
+      213: -7186091106406542229
+    second: CrimsonCore Asset_1
+  - first:
+      213: -3152299667379358088
+    second: CrimsonCore Asset_2
+  - first:
+      213: -7603018144606453467
+    second: CrimsonCore Asset_3
+  - first:
+      213: -1756436885391798476
+    second: CrimsonCore Asset_4
+  - first:
+      213: 6752844510735772083
+    second: CrimsonCore Asset_5
+  - first:
+      213: 282614333705828176
+    second: CrimsonCore Asset_6
+  - first:
+      213: -347621832201696071
+    second: CrimsonCore Asset_7
+  - first:
+      213: -3070824514190606155
+    second: CrimsonCore Asset_8
+  - first:
+      213: 3474180613885707520
+    second: CrimsonCore Asset_9
+  - first:
+      213: -1441798446681259426
+    second: CrimsonCore Asset_10
+  - first:
+      213: -3015787945833872276
+    second: CrimsonCore Asset_11
+  - first:
+      213: -5858289399648107510
+    second: CrimsonCore Asset_12
+  - first:
+      213: 255205661973477228
+    second: CrimsonCore Asset_13
+  - first:
+      213: -6618665795167176367
+    second: CrimsonCore Asset_14
+  - first:
+      213: 411572221025340240
+    second: CrimsonCore Asset_15
+  - first:
+      213: -7069334922631405522
+    second: CrimsonCore Asset_16
+  - first:
+      213: 638269551886609549
+    second: CrimsonCore Asset_17
+  - first:
+      213: 970687635089244047
+    second: CrimsonCore Asset_18
+  - first:
+      213: -4714623793519424289
+    second: CrimsonCore Asset_19
+  - first:
+      213: 4663022989365007546
+    second: CrimsonCore Asset_20
+  - first:
+      213: -1751484822785316310
+    second: CrimsonCore Asset_21
+  - first:
+      213: -5415944046111341900
+    second: CrimsonCore Asset_22
+  - first:
+      213: -1234662585715155928
+    second: CrimsonCore Asset_23
+  - first:
+      213: 496303997075330381
+    second: CrimsonCore Asset_24
+  - first:
+      213: -3132274543508440774
+    second: CrimsonCore Asset_25
+  - first:
+      213: 1022583943108564495
+    second: CrimsonCore Asset_26
+  - first:
+      213: -8660714560108146190
+    second: CrimsonCore Asset_27
+  - first:
+      213: -4807231510719223884
+    second: CrimsonCore Asset_28
+  - first:
+      213: -314433724333844879
+    second: CrimsonCore Asset_29
+  - first:
+      213: 6815383665652796812
+    second: CrimsonCore Asset_30
+  - first:
+      213: -4807556493265370454
+    second: CrimsonCore Asset_31
+  - first:
+      213: -5931795950858098688
+    second: CrimsonCore Asset_32
+  - first:
+      213: 6091041112951021559
+    second: CrimsonCore Asset_33
+  - first:
+      213: -3423434039463932931
+    second: CrimsonCore Asset_34
+  - first:
+      213: 864299386128341013
+    second: CrimsonCore Asset_35
+  - first:
+      213: 290971928423010876
+    second: CrimsonCore Asset_36
+  - first:
+      213: 7311116197183333703
+    second: CrimsonCore Asset_37
+  - first:
+      213: -3496654612775039521
+    second: CrimsonCore Asset_38
+  - first:
+      213: -3280842351223078156
+    second: CrimsonCore Asset_39
+  - first:
+      213: 9198860382817462773
+    second: CrimsonCore Asset_40
+  - first:
+      213: -70351213945299133
+    second: CrimsonCore Asset_41
+  - first:
+      213: -4917745689802799743
+    second: CrimsonCore Asset_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CrimsonCore Asset_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 266
+        width: 53
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f665dc82dd988d0800000000000000
+      internalID: -2843498522394333407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_1
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 265
+        width: 55
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b645b075630e54c90800000000000000
+      internalID: -7186091106406542229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_2
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 318
+        width: 102
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87675447728c044d0800000000000000
+      internalID: -3152299667379358088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_3
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 269
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52102eda747ac7690800000000000000
+      internalID: -7603018144606453467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_4
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 269
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f04df65f1ef97e0800000000000000
+      internalID: -1756436885391798476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_5
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 272
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b92added4ce6bd50800000000000000
+      internalID: 6752844510735772083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_6
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 273
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05738f83d3c0ce300800000000000000
+      internalID: 282614333705828176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_7
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 284
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc827f09cffc2bf0800000000000000
+      internalID: -347621832201696071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_8
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 277
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b08b10df5d3265d0800000000000000
+      internalID: -3070824514190606155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_9
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 275
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005c4308cd4c63030800000000000000
+      internalID: 3474180613885707520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_10
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 271
+        width: 19
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e528ad3a3f3bdfbe0800000000000000
+      internalID: -1441798446681259426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_11
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 281
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64caa277d4c526d0800000000000000
+      internalID: -3015787945833872276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_12
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 268
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04c98e54dc23bea0800000000000000
+      internalID: -5858289399648107510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_13
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 181
+        width: 77
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67f89a823caa8300800000000000000
+      internalID: 255205661973477228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_14
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 93
+        width: 117
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1593808c686c524a0800000000000000
+      internalID: -6618665795167176367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_15
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 198
+        width: 64
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b42a121c236b500800000000000000
+      internalID: 411572221025340240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_16
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 172
+        width: 102
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20aa42c75da4ed90800000000000000
+      internalID: -7069334922631405522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_17
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 196
+        width: 67
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c262796c69bd800800000000000000
+      internalID: 638269551886609549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_18
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 181
+        width: 89
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8fbb5dd243987d00800000000000000
+      internalID: 970687635089244047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_19
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 127
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc8ba193aa429eb0800000000000000
+      internalID: -4714623793519424289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_20
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 99
+        width: 55
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4d49cf3b266b040800000000000000
+      internalID: 4663022989365007546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_21
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 91
+        width: 106
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2aa46c55d971b7e0800000000000000
+      internalID: -1751484822785316310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_22
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 81
+        width: 51
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b24420c593b6d4b0800000000000000
+      internalID: -5415944046111341900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_23
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 135
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c9bf87be89ddee0800000000000000
+      internalID: -1234662585715155928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_24
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 127
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4518461bd933e600800000000000000
+      internalID: 496303997075330381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_25
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 94
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a393e2fe5ece784d0800000000000000
+      internalID: -3132274543508440774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_26
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 60
+        width: 64
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06110aada2f03e00800000000000000
+      internalID: 1022583943108564495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_27
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 69
+        width: 34
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f153b77ef5fec780800000000000000
+      internalID: -8660714560108146190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_28
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 92
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b7248a2968494db0800000000000000
+      internalID: -4807231510719223884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_29
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 95
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1769da39138e2abf0800000000000000
+      internalID: -314433724333844879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_30
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 37
+        width: 84
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d0c3f955b159e50800000000000000
+      internalID: 6815383665652796812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_31
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 32
+        width: 83
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa28b4547d0284db0800000000000000
+      internalID: -4807556493265370454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_32
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 64
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008a00db2070eada0800000000000000
+      internalID: -5931795950858098688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_33
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 32
+        width: 36
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ffdeb9de99b78450800000000000000
+      internalID: 6091041112951021559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_34
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 76
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb85c511e48d70d0800000000000000
+      internalID: -3423434039463932931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_35
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 31
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51894c166bb9efb00800000000000000
+      internalID: 864299386128341013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_36
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 64
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3293416d6db90400800000000000000
+      internalID: 290971928423010876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_37
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 35
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 745a7b4027d467560800000000000000
+      internalID: 7311116197183333703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_38
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 52
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd005fd723697fc0800000000000000
+      internalID: -3496654612775039521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_39
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 31
+        width: 65
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f28a43a34b1872d0800000000000000
+      internalID: -3280842351223078156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_40
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 30
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9af30d7cae8af70800000000000000
+      internalID: 9198860382817462773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_41
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 32
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34fd54391ff060ff0800000000000000
+      internalID: -70351213945299133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonCore Asset_42
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 0
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1858897b958a0cbb0800000000000000
+      internalID: -4917745689802799743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CrimsonCore Asset_0: -2843498522394333407
+      CrimsonCore Asset_1: -7186091106406542229
+      CrimsonCore Asset_10: -1441798446681259426
+      CrimsonCore Asset_11: -3015787945833872276
+      CrimsonCore Asset_12: -5858289399648107510
+      CrimsonCore Asset_13: 255205661973477228
+      CrimsonCore Asset_14: -6618665795167176367
+      CrimsonCore Asset_15: 411572221025340240
+      CrimsonCore Asset_16: -7069334922631405522
+      CrimsonCore Asset_17: 638269551886609549
+      CrimsonCore Asset_18: 970687635089244047
+      CrimsonCore Asset_19: -4714623793519424289
+      CrimsonCore Asset_2: -3152299667379358088
+      CrimsonCore Asset_20: 4663022989365007546
+      CrimsonCore Asset_21: -1751484822785316310
+      CrimsonCore Asset_22: -5415944046111341900
+      CrimsonCore Asset_23: -1234662585715155928
+      CrimsonCore Asset_24: 496303997075330381
+      CrimsonCore Asset_25: -3132274543508440774
+      CrimsonCore Asset_26: 1022583943108564495
+      CrimsonCore Asset_27: -8660714560108146190
+      CrimsonCore Asset_28: -4807231510719223884
+      CrimsonCore Asset_29: -314433724333844879
+      CrimsonCore Asset_3: -7603018144606453467
+      CrimsonCore Asset_30: 6815383665652796812
+      CrimsonCore Asset_31: -4807556493265370454
+      CrimsonCore Asset_32: -5931795950858098688
+      CrimsonCore Asset_33: 6091041112951021559
+      CrimsonCore Asset_34: -3423434039463932931
+      CrimsonCore Asset_35: 864299386128341013
+      CrimsonCore Asset_36: 290971928423010876
+      CrimsonCore Asset_37: 7311116197183333703
+      CrimsonCore Asset_38: -3496654612775039521
+      CrimsonCore Asset_39: -3280842351223078156
+      CrimsonCore Asset_4: -1756436885391798476
+      CrimsonCore Asset_40: 9198860382817462773
+      CrimsonCore Asset_41: -70351213945299133
+      CrimsonCore Asset_42: -4917745689802799743
+      CrimsonCore Asset_5: 6752844510735772083
+      CrimsonCore Asset_6: 282614333705828176
+      CrimsonCore Asset_7: -347621832201696071
+      CrimsonCore Asset_8: -3070824514190606155
+      CrimsonCore Asset_9: 3474180613885707520
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

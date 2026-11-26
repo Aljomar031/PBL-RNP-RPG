@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e150bb3c7c6092f43881853ca8943bfe, type: 3}
+  m_Name: Brawler's Brew
+  m_EditorClassIdentifier: Assembly-CSharp::Revitalization.Items.ConsumableData
+  consumableName: Brawler's Brew
+  description: For 3 turns, grants 5 Physical Attack (AD) and reduces Armor (AR)
+    by 2.
+  icon: {fileID: 21300000, guid: 372e283eeaa742ca9bbe9dfbb56d9498, type: 3}
+  rarity: 2
+  category: 4
+  maxStackSize: 5
+  usableOutsideCombat: 1
+  flatHealAmount: 0
+  percentMaxHPHeal: 0
+  flatManaRestore: 0
+  percentMaxManaRestore: 0
+  cleanseAllNegativeEffects: 0
+  statusesToCleanse: []
+  buffDurationTurns: 3
+  tempBonusAD: 5
+  tempBonusAP: 0
+  tempBonusAR: -2
+  tempBonusMR: 0
+  tempBonusSpeed: 0
+  tempBonusManaRegen: 0
+  throwableDamage: 0
+  throwableDamageType: 1
+  applyAntiHealPct: 0
+  antiHealDuration: 0
+  guaranteesFlee: 0

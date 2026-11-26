@@ -1,0 +1,2539 @@
+fileFormatVersion: 2
+guid: d1ea2f68fe842a84f8457769ef0b85c8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3310002292416464744
+    second: image-removebg-preview_0
+  - first:
+      213: 3465280639480317682
+    second: image-removebg-preview_1
+  - first:
+      213: 4337046748960614032
+    second: image-removebg-preview_2
+  - first:
+      213: -5973860886773078451
+    second: image-removebg-preview_3
+  - first:
+      213: 4296832259876389077
+    second: image-removebg-preview_4
+  - first:
+      213: -5059381527521186713
+    second: image-removebg-preview_5
+  - first:
+      213: 2308676759794796549
+    second: image-removebg-preview_6
+  - first:
+      213: -4243502756452155397
+    second: image-removebg-preview_7
+  - first:
+      213: 1289079217369458388
+    second: image-removebg-preview_8
+  - first:
+      213: -8052612002384574576
+    second: image-removebg-preview_9
+  - first:
+      213: -5045857686825991781
+    second: image-removebg-preview_10
+  - first:
+      213: -4468297830267196863
+    second: image-removebg-preview_11
+  - first:
+      213: -5008872124627061265
+    second: image-removebg-preview_12
+  - first:
+      213: 2744027708782028073
+    second: image-removebg-preview_13
+  - first:
+      213: -1571206061166195802
+    second: image-removebg-preview_14
+  - first:
+      213: 3710642153587395800
+    second: image-removebg-preview_15
+  - first:
+      213: 5878465345187633930
+    second: image-removebg-preview_16
+  - first:
+      213: 4123767908748144363
+    second: image-removebg-preview_17
+  - first:
+      213: -2559463083569719864
+    second: image-removebg-preview_18
+  - first:
+      213: 7502702223321754294
+    second: image-removebg-preview_19
+  - first:
+      213: 1157934379632732744
+    second: image-removebg-preview_20
+  - first:
+      213: -4782060873809666843
+    second: image-removebg-preview_21
+  - first:
+      213: -4670076018837949243
+    second: image-removebg-preview_22
+  - first:
+      213: -2797068014931384748
+    second: image-removebg-preview_23
+  - first:
+      213: -6767916492467018234
+    second: image-removebg-preview_24
+  - first:
+      213: -8513480128035147750
+    second: image-removebg-preview_25
+  - first:
+      213: 950412700754098565
+    second: image-removebg-preview_26
+  - first:
+      213: 5741519513999596874
+    second: image-removebg-preview_27
+  - first:
+      213: 6727703766427087052
+    second: image-removebg-preview_28
+  - first:
+      213: 2126753261180990793
+    second: image-removebg-preview_29
+  - first:
+      213: -1961395943485592742
+    second: image-removebg-preview_30
+  - first:
+      213: 1434857894591378821
+    second: image-removebg-preview_31
+  - first:
+      213: -4992065131505491011
+    second: image-removebg-preview_32
+  - first:
+      213: -5839959320211065750
+    second: image-removebg-preview_33
+  - first:
+      213: -2408811315591379240
+    second: image-removebg-preview_34
+  - first:
+      213: -9038131580314784611
+    second: image-removebg-preview_35
+  - first:
+      213: -1015200551605563650
+    second: image-removebg-preview_36
+  - first:
+      213: -7278920866140056840
+    second: image-removebg-preview_37
+  - first:
+      213: 2821688049860952490
+    second: image-removebg-preview_38
+  - first:
+      213: -2895508439282517276
+    second: image-removebg-preview_39
+  - first:
+      213: 8104237691463279940
+    second: image-removebg-preview_40
+  - first:
+      213: 1013003919862571430
+    second: image-removebg-preview_41
+  - first:
+      213: 4843347566681214395
+    second: image-removebg-preview_42
+  - first:
+      213: -801310273659635748
+    second: image-removebg-preview_43
+  - first:
+      213: -3637393245584058328
+    second: image-removebg-preview_44
+  - first:
+      213: 6226038381717307352
+    second: image-removebg-preview_45
+  - first:
+      213: 2775062709174071830
+    second: image-removebg-preview_46
+  - first:
+      213: 744078624271851234
+    second: image-removebg-preview_47
+  - first:
+      213: 3194196650353834221
+    second: image-removebg-preview_48
+  - first:
+      213: 4665513102382569799
+    second: image-removebg-preview_49
+  - first:
+      213: 2015937658109151966
+    second: image-removebg-preview_50
+  - first:
+      213: 4857436701230244837
+    second: image-removebg-preview_51
+  - first:
+      213: 4433755739566805464
+    second: image-removebg-preview_52
+  - first:
+      213: 4749472110817699350
+    second: image-removebg-preview_53
+  - first:
+      213: -313374787197580443
+    second: image-removebg-preview_54
+  - first:
+      213: 6770744748063797063
+    second: image-removebg-preview_55
+  - first:
+      213: 5556615343398342271
+    second: image-removebg-preview_56
+  - first:
+      213: -5745408463549417056
+    second: image-removebg-preview_57
+  - first:
+      213: -4386459242964534636
+    second: image-removebg-preview_58
+  - first:
+      213: -1476446439294736826
+    second: image-removebg-preview_59
+  - first:
+      213: 6948902585345261744
+    second: image-removebg-preview_60
+  - first:
+      213: 4185684018434136053
+    second: image-removebg-preview_61
+  - first:
+      213: 7934950031949778138
+    second: image-removebg-preview_62
+  - first:
+      213: 8440654867821883622
+    second: image-removebg-preview_63
+  - first:
+      213: 4710703111239956901
+    second: image-removebg-preview_64
+  - first:
+      213: 5150313883870247941
+    second: image-removebg-preview_65
+  - first:
+      213: 3382190272218077234
+    second: image-removebg-preview_66
+  - first:
+      213: -499076567401136555
+    second: image-removebg-preview_67
+  - first:
+      213: 830560942749417790
+    second: image-removebg-preview_68
+  - first:
+      213: 7474462505900426318
+    second: image-removebg-preview_69
+  - first:
+      213: 2637343048789037585
+    second: image-removebg-preview_70
+  - first:
+      213: 5747383194497902054
+    second: image-removebg-preview_71
+  - first:
+      213: 2480062705160602979
+    second: image-removebg-preview_72
+  - first:
+      213: 352978436479481752
+    second: image-removebg-preview_73
+  - first:
+      213: 1176133364935756913
+    second: image-removebg-preview_74
+  - first:
+      213: -2909303998716181714
+    second: image-removebg-preview_75
+  - first:
+      213: 4343431585903483432
+    second: image-removebg-preview_76
+  - first:
+      213: -4779194495550414463
+    second: image-removebg-preview_77
+  - first:
+      213: -199258233214073145
+    second: image-removebg-preview_78
+  - first:
+      213: -2981539890497382933
+    second: image-removebg-preview_79
+  - first:
+      213: 6347397601845591875
+    second: image-removebg-preview_80
+  - first:
+      213: -6768822838063778558
+    second: image-removebg-preview_81
+  - first:
+      213: -6880679809338155208
+    second: image-removebg-preview_82
+  - first:
+      213: 2686313170604696741
+    second: image-removebg-preview_83
+  - first:
+      213: 7962136378396336815
+    second: image-removebg-preview_84
+  - first:
+      213: -2130674210507407008
+    second: image-removebg-preview_85
+  - first:
+      213: -1617088694969769301
+    second: image-removebg-preview_86
+  - first:
+      213: 742567189235890112
+    second: image-removebg-preview_87
+  - first:
+      213: 4933875887937994207
+    second: image-removebg-preview_88
+  - first:
+      213: 7140852420233526472
+    second: image-removebg-preview_89
+  - first:
+      213: 7059266619274800313
+    second: image-removebg-preview_90
+  - first:
+      213: -7589724711817679579
+    second: image-removebg-preview_91
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Corrupted Sprites_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 300
+        width: 62
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40754041418a7ca4db353f5020c45124
+      internalID: 834165810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_1
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 300
+        width: 64
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b99ec46853d58ba4f8cfb11c1fc5494c
+      internalID: -598666454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_2
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 299
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ecfde29bb92e1e469b129aaec8f4eec
+      internalID: -1062560254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 299
+        width: 44
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21df1d207d3d5644ba56d88d230ab71d
+      internalID: 2070680018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_4
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 299
+        width: 39
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b897341f5dddf84fb1e0065cb4c3ea0
+      internalID: 651028306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_5
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 330
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6907790b9ee2f714aa1e9305f7f6ddce
+      internalID: -814164101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_6
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 299
+        width: 31
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f675d23387134f4fa3436fab71d3f19
+      internalID: -1072382569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_7
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 299
+        width: 40
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b303c26e14642144bc2b2bce140c2d8
+      internalID: 318619360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_8
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 300
+        width: 42
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c5e1cda065788e4e83da5a6c362a0b4
+      internalID: -1903284310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_9
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 300
+        width: 42
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ecda5f8c6614a3418eaa3d34d9f2197
+      internalID: 282425973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_10
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 335
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bce9c1a15280dd3439eaf8c67e3f8a7d
+      internalID: -6659044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_11
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 335
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4bd0c3cf6b07ea4ab8b68885a6c7616
+      internalID: 156501834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_12
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 336
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6dafb07a253c054cac1c26d1422aabe
+      internalID: 1485389643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_13
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 333
+        width: 55
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f0dd667070139c4eb9fa1ce9c41ca55
+      internalID: -1711643344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_14
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 299
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8e38ba0d172bcd49ac48ae88d5364d9
+      internalID: 315572395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_15
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 301
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5aad9f5639e4e38488bb251b7429d373
+      internalID: 2067684391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_16
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 303
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aa5658420a0f4b4d9a1be1c51c7b2c0
+      internalID: 1656796886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_17
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 299
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 922fc36c33c08d74d9bf1df70fa3e465
+      internalID: 1398272108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_18
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 300
+        width: 53
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 958813b5b037c8d41895872117366634
+      internalID: 1766228963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_19
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 246
+        width: 43
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cb8bb77e15857e46861919682a3c4fe
+      internalID: 787010906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_20
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 247
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b88865d4ebbcde43919ac42eb952c93
+      internalID: -1327462413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_21
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 247
+        width: 54
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd3b5f0f821b9334d8c923172ab5ca11
+      internalID: 1610267340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_22
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 248
+        width: 41
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f8f64655c91f274ea91e2bd210893f9
+      internalID: 445947267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_23
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 246
+        width: 43
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0dc3ace42603274298710f4e6ec990e
+      internalID: 699060114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_24
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 246
+        width: 40
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b93aad8b2148d543bd82fd06f259260
+      internalID: 525618437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_25
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 248
+        width: 38
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce57a9884bf97074aa597b133fbb4086
+      internalID: -1905811435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_26
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 246
+        width: 41
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7032713b0fead2f47a33c8efcbbdfef3
+      internalID: -598189404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_27
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 244
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fd09f07e49c8454290070de9fb5c09a
+      internalID: 713143566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_28
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 245
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17cf0ac078e1fbb4a933bc9c47c61336
+      internalID: 1637896713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_29
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 243
+        width: 53
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f526bd9881fbae5428aeaecf5c0c2df7
+      internalID: 660639465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_30
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 243
+        width: 55
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2633e71d6c3e6134fb8520a453f061a7
+      internalID: -1949163604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_31
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 253
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 599249c7b95fd844b956ba0a72504195
+      internalID: -1072390219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_32
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 253
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93a44ea01ed37484ab6552fb15d1b1c8
+      internalID: -394130100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_33
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 253
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7039e9c0854602e45b9343a49ce44ad6
+      internalID: -1035715736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_34
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 204
+        width: 42
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d57561f03dae1a04398c3dc0229a4e8e
+      internalID: 589070759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_35
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 204
+        width: 45
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23cd8ad32f5c0d54d9995f35b9288261
+      internalID: -1202119208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_36
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 206
+        width: 61
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24248c915105dbe48812e0729981ced3
+      internalID: -1693040152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_37
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 206
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2acbd3b8eaa31bc4e811911249d49a32
+      internalID: 1195413041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_38
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 205
+        width: 39
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e463a2ac33351c4abd5a81d627e3768
+      internalID: -1877762825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_39
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 206
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5135a8aa7daf0a149a761c765b5ae2eb
+      internalID: 1182795159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_40
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 203
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bac3aaea3b3d43f479382bac9e54f074
+      internalID: -1455524074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_41
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 202
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 568134d711627dd4984df1bc4ad225e0
+      internalID: -1843598334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_42
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 202
+        width: 45
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb2ad19712d0c024f92b1123a1e71ec0
+      internalID: 978051151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_43
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 199
+        width: 48
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 832edc7aba1d1ae459a46f776678846e
+      internalID: 84090002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_44
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 205
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1b1e2c06eb59a741b5893b52a042d92
+      internalID: -451581773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_45
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 211
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e78cca241cedbb04ba4a9c5a5d849246
+      internalID: -1590982813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_46
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 210
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7375330ab9b5733408c3c10a738876ca
+      internalID: 928964912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_47
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 209
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87edacf6538466146bdd996328be9e0d
+      internalID: -1220995443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_48
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 159
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f075e193381edca49a0e9187d1c9e1e9
+      internalID: -953892352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_49
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 158
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5746d4e30f37a249ad0495704e91557
+      internalID: 1081136272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_50
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 151
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed4af5dc460855e45a2c65861f464716
+      internalID: 1770083144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_51
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 129
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 374ae89ac2b851e4e8eaec9c0b3e4771
+      internalID: 1687238252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_52
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 131
+        width: 57
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9c1936e738ccb34c984908d9a725531
+      internalID: 1325440089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_53
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 136
+        width: 54
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e80199f67549ab47a0a164f4fd81ab6
+      internalID: -1281213569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_54
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 140
+        width: 54
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db34bc2e9df7b1543a83e7a5d8c94f27
+      internalID: -1125792550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_55
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 134
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71c6b85fcd980aa41a6daf0e735e6f55
+      internalID: 1051024335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_56
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 129
+        width: 127
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 318d7ba731fd39143b1204f82f1a58c3
+      internalID: 1455178772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_57
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 153
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4c922c869345154d9825d7ed09d72d6
+      internalID: 902489868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_58
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 129
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7b67a2b14ea0d74ca0ef9b424361c20
+      internalID: -1017107519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_59
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 126
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35e904e3f3e497d4d943e646f211e3bb
+      internalID: 155032373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_60
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 96
+        width: 51
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 853bca7a5a63cc54c80669436117b1c7
+      internalID: -1586329592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_61
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 121
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2268262ec20941468beecb828e8b87b
+      internalID: 1938570364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_62
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 98
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 539b1712825215348b7811055cf761d5
+      internalID: -1213323568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_63
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 98
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f24f6a58c73710e4186d880899272e11
+      internalID: 1152443024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_64
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 97
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6acd375e8058b35448d241f66bc3e174
+      internalID: -1159335914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_65
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 100
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39e26aecae1f2284bae24ba252ef1b84
+      internalID: 840650193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_66
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 96
+        width: 42
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01a8257952e96a54f838b48cb493f3e4
+      internalID: -1385145256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_67
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 94
+        width: 45
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7428d48898e68249bf658f59f96bed4
+      internalID: 1222114647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_68
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 96
+        width: 47
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16330c9e1d03bd64e8f7f0eba1be8ee2
+      internalID: 1095222126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_69
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 95
+        width: 51
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cf156b9f94062740a9b8af1f03d161b
+      internalID: -2082363501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_70
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 15
+        width: 86
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 708690d1586c0ed41b9c69b2dd5ec009
+      internalID: -1309392774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_71
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 81
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96bb6e0f3ac2ba742b9883c43c8301b8
+      internalID: -673138843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_72
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 77
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4cfc670901e17f43ab41111af5f8d56
+      internalID: 726880175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_73
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 14
+        width: 76
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41808e837c538a348b1faf8913fa3462
+      internalID: 212847046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_74
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 75
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7fcdd01560c3744b8db2b3744756d6b
+      internalID: -519437714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_75
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 66
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ab0b707259397540a923c8fe9a9d127
+      internalID: -2093501804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_76
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 21
+        width: 63
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7027e8c75076f044d9310edb20f4da65
+      internalID: -869274819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_77
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 19
+        width: 61
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ec4fb95e832826429fd276910272614
+      internalID: -1881532048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_78
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 72
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3769fce7bd928b469fb7e76efff0383
+      internalID: -546485532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_79
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 22
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbcbf0c1bf82b844baf9fdc65b1b8f6e
+      internalID: -658207972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_80
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 21
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7cc6b1a8da875444ba4b24a3920ec02
+      internalID: 1510379815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_81
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 21
+        width: 148
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65098655f1c371a46a2e1776d943997b
+      internalID: -1527001795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_82
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 18
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c86a71d83b8fab54bb1c2a138d9aef73
+      internalID: 155705985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_83
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 22
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 082181b6616085542be9878b1a8b9705
+      internalID: 618070386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_84
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 22
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c21eac45f8d6f094eb5045374352e4af
+      internalID: -929944859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_85
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 13
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17ca33dd069067e48a15f3ee73793c4a
+      internalID: 1360335944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_86
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 15
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caf89a6e6860a6f4e9edd0e6ccda2f34
+      internalID: -337446472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_87
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 15
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2843f10e7bde1343a17fb9064c14c7d
+      internalID: -1009235468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_88
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 9
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 218df1df2124d5040b65eb3df703a709
+      internalID: 729092074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_89
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 15
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51ceeeccd44aef94fba44ead39a65699
+      internalID: -1026119624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_90
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 8
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6280e0bc202c8e449badd55e6f003ba8
+      internalID: 1841065807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Sprites_91
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 9
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b027dc23ef785da4c9578aece91be428
+      internalID: -1094965216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e03941b48dea79446a33b18b44125787
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: True
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":true,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Corrupted Sprites_0: 834165810
+      Corrupted Sprites_1: -598666454
+      Corrupted Sprites_10: -6659044
+      Corrupted Sprites_11: 156501834
+      Corrupted Sprites_12: 1485389643
+      Corrupted Sprites_13: -1711643344
+      Corrupted Sprites_14: 315572395
+      Corrupted Sprites_15: 2067684391
+      Corrupted Sprites_16: 1656796886
+      Corrupted Sprites_17: 1398272108
+      Corrupted Sprites_18: 1766228963
+      Corrupted Sprites_19: 787010906
+      Corrupted Sprites_2: -1062560254
+      Corrupted Sprites_20: -1327462413
+      Corrupted Sprites_21: 1610267340
+      Corrupted Sprites_22: 445947267
+      Corrupted Sprites_23: 699060114
+      Corrupted Sprites_24: 525618437
+      Corrupted Sprites_25: -1905811435
+      Corrupted Sprites_26: -598189404
+      Corrupted Sprites_27: 713143566
+      Corrupted Sprites_28: 1637896713
+      Corrupted Sprites_29: 660639465
+      Corrupted Sprites_3: 2070680018
+      Corrupted Sprites_30: -1949163604
+      Corrupted Sprites_31: -1072390219
+      Corrupted Sprites_32: -394130100
+      Corrupted Sprites_33: -1035715736
+      Corrupted Sprites_34: 589070759
+      Corrupted Sprites_35: -1202119208
+      Corrupted Sprites_36: -1693040152
+      Corrupted Sprites_37: 1195413041
+      Corrupted Sprites_38: -1877762825
+      Corrupted Sprites_39: 1182795159
+      Corrupted Sprites_4: 651028306
+      Corrupted Sprites_40: -1455524074
+      Corrupted Sprites_41: -1843598334
+      Corrupted Sprites_42: 978051151
+      Corrupted Sprites_43: 84090002
+      Corrupted Sprites_44: -451581773
+      Corrupted Sprites_45: -1590982813
+      Corrupted Sprites_46: 928964912
+      Corrupted Sprites_47: -1220995443
+      Corrupted Sprites_48: -953892352
+      Corrupted Sprites_49: 1081136272
+      Corrupted Sprites_5: -814164101
+      Corrupted Sprites_50: 1770083144
+      Corrupted Sprites_51: 1687238252
+      Corrupted Sprites_52: 1325440089
+      Corrupted Sprites_53: -1281213569
+      Corrupted Sprites_54: -1125792550
+      Corrupted Sprites_55: 1051024335
+      Corrupted Sprites_56: 1455178772
+      Corrupted Sprites_57: 902489868
+      Corrupted Sprites_58: -1017107519
+      Corrupted Sprites_59: 155032373
+      Corrupted Sprites_6: -1072382569
+      Corrupted Sprites_60: -1586329592
+      Corrupted Sprites_61: 1938570364
+      Corrupted Sprites_62: -1213323568
+      Corrupted Sprites_63: 1152443024
+      Corrupted Sprites_64: -1159335914
+      Corrupted Sprites_65: 840650193
+      Corrupted Sprites_66: -1385145256
+      Corrupted Sprites_67: 1222114647
+      Corrupted Sprites_68: 1095222126
+      Corrupted Sprites_69: -2082363501
+      Corrupted Sprites_7: 318619360
+      Corrupted Sprites_70: -1309392774
+      Corrupted Sprites_71: -673138843
+      Corrupted Sprites_72: 726880175
+      Corrupted Sprites_73: 212847046
+      Corrupted Sprites_74: -519437714
+      Corrupted Sprites_75: -2093501804
+      Corrupted Sprites_76: -869274819
+      Corrupted Sprites_77: -1881532048
+      Corrupted Sprites_78: -546485532
+      Corrupted Sprites_79: -658207972
+      Corrupted Sprites_8: -1903284310
+      Corrupted Sprites_80: 1510379815
+      Corrupted Sprites_81: -1527001795
+      Corrupted Sprites_82: 155705985
+      Corrupted Sprites_83: 618070386
+      Corrupted Sprites_84: -929944859
+      Corrupted Sprites_85: 1360335944
+      Corrupted Sprites_86: -337446472
+      Corrupted Sprites_87: -1009235468
+      Corrupted Sprites_88: 729092074
+      Corrupted Sprites_89: -1026119624
+      Corrupted Sprites_9: 282425973
+      Corrupted Sprites_90: 1841065807
+      Corrupted Sprites_91: -1094965216
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

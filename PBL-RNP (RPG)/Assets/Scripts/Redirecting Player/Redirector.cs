@@ -18,8 +18,7 @@ public class Redirector : MonoBehaviour
             return;
 
         isLoading = true;
-        nextSpawnPointName = spawnPointName;
-        SceneManager.LoadScene(sceneToLoad);
+        LoadSceneAtSpawnPoint(sceneToLoad, spawnPointName);
     }
 
     // The Player uses this after the destination scene loads.
@@ -30,10 +29,33 @@ public class Redirector : MonoBehaviour
         return result;
     }
 
+    // Lets an interactable door use the same scene and spawn-point transition as a doorway trigger.
+    public static void LoadSceneAtSpawnPoint(string sceneName, string arrivalSpawnPoint)
+    {
+        if (string.IsNullOrWhiteSpace(sceneName))
+        {
+            Debug.LogWarning("Cannot load a scene because its name is empty.");
+            return;
+        }
+
+        nextSpawnPointName = arrivalSpawnPoint;
+        if (GameStateManager.Instance != null)
+            GameStateManager.Instance.CapturePartyProgress();
+
+        Time.timeScale = 1f;
+        CharacterController.ResetMovementLocksForSceneChange();
+        SceneManager.LoadScene(sceneName);
+    }
+
     // Keeps the existing method available for any Inspector button
     // that already calls it.
     public void GoToScene(string sceneName)
     {
+        if (GameStateManager.Instance != null)
+            GameStateManager.Instance.CapturePartyProgress();
+
+        Time.timeScale = 1f;
+        CharacterController.ResetMovementLocksForSceneChange();
         SceneManager.LoadScene(sceneName);
     }
 }

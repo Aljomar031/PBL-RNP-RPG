@@ -1,13 +1,17 @@
 using System;
 using System.Text;
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Networking;
 using UnityEngine.SceneManagement;
+using Revitalization.Combat;
+using Revitalization.Items;
 
 public class SupabaseCloudSave : MonoBehaviour
 {
     public static SupabaseCloudSave Instance { get; private set; }
+    public bool IsRestoringSaveData => suppressSceneAutoSave;
 
     [Header("Supabase")]
     [SerializeField] private Login loginSettings;
@@ -54,6 +58,26 @@ public class SupabaseCloudSave : MonoBehaviour
     {
         public SlotRow[] items;
     }
+
+    [Serializable]
+    private class FunctionRequest
+    {
+        public string action;
+        public int slot_number;
+        public SaveRow save_row;
+    }
+
+    [Serializable]
+    private class FunctionResponse
+    {
+        public bool ok;
+        public string error;
+        public string saved_at;
+        public SaveRow save_row;
+        public SlotRow[] slots;
+    }
+
+    private string FunctionUrl => supabaseUrl.TrimEnd('/') + "/functions/v1/protected-save";
 
     private void Awake()
     {
@@ -143,13 +167,20 @@ public class SupabaseCloudSave : MonoBehaviour
 
         busy = true;
 
-        string url = TableUrl +
-            "?select=slot_number,saved_at&user_id=eq." +
-            Uri.EscapeDataString(AuthSession.UserId);
-
-        using (UnityWebRequest request = UnityWebRequest.Get(url))
+        FunctionRequest bodyData = new FunctionRequest
         {
+            action = "list"
+        };
+
+        byte[] body = Encoding.UTF8.GetBytes(JsonUtility.ToJson(bodyData));
+
+        using (UnityWebRequest request =
+               new UnityWebRequest(FunctionUrl, "POST"))
+        {
+            request.uploadHandler = new UploadHandlerRaw(body);
+            request.downloadHandler = new DownloadHandlerBuffer();
             AddHeaders(request);
+
             yield return request.SendWebRequest();
 
             if (request.result != UnityWebRequest.Result.Success)
@@ -163,11 +194,9 @@ public class SupabaseCloudSave : MonoBehaviour
                 yield break;
             }
 
-            string wrappedJson =
-                "{\"items\":" + request.downloadHandler.text + "}";
-
-            SlotRowArray response =
-                JsonUtility.FromJson<SlotRowArray>(wrappedJson);
+            FunctionResponse response =
+                JsonUtility.FromJson<FunctionResponse>(
+                    request.downloadHandler.text);
 
             SaveSlotMenu menu = FindFirstObjectByType<SaveSlotMenu>();
 
@@ -176,9 +205,9 @@ public class SupabaseCloudSave : MonoBehaviour
                 for (int slot = 1; slot <= 6; slot++)
                     menu.SetSlotData(slot, false, null);
 
-                if (response != null && response.items != null)
+                if (response != null && response.slots != null)
                 {
-                    foreach (SlotRow row in response.items)
+                    foreach (SlotRow row in response.slots)
                     {
                         if (row != null)
                             menu.SetSlotData(
@@ -200,6 +229,12 @@ public class SupabaseCloudSave : MonoBehaviour
 
     private IEnumerator SaveSlotRoutine(int slotNumber)
     {
+        if (BattleManager.IsBattleActive)
+        {
+            Debug.Log("Autosave skipped while a battle is active.");
+            yield break;
+        }
+
         if (slotNumber < 1 || slotNumber > 6)
         {
             Debug.LogError("Slot number must be from 1 to 6.");
@@ -235,6 +270,10 @@ public class SupabaseCloudSave : MonoBehaviour
             yield break;
         }
 
+        // Capture party data before a test map unloads its character objects.
+        if (GameStateManager.Instance != null)
+            GameStateManager.Instance.CapturePartyProgress();
+
         busy = true;
         bool saveSucceeded = false;
 
@@ -242,15 +281,21 @@ public class SupabaseCloudSave : MonoBehaviour
 
         GameSaveData data = new GameSaveData
         {
-            version = 1,
+            version = 3,
             sceneName = SceneManager.GetActiveScene().name,
+            coins = GameStateManager.Instance != null
+                ? GameStateManager.Instance.Coins
+                : 0,
             playerPosition = new PlayerPositionSaveData
             {
                 x = position.x,
                 y = position.y,
                 z = position.z
             },
-            quests = QuestManager.Instance.ExportSaveData()
+            quests = QuestManager.Instance.ExportSaveData(),
+            unlockedCharacterIds = ExportUnlockedCharacterIds(),
+            characters = ExportCharacterProgress(),
+            inventory = ExportInventoryItems()
         };
 
         SaveRow row = new SaveRow
@@ -263,24 +308,26 @@ public class SupabaseCloudSave : MonoBehaviour
             save_data = data
         };
 
-        byte[] body = Encoding.UTF8.GetBytes(JsonUtility.ToJson(row));
-        string url = TableUrl + "?on_conflict=user_id,slot_number";
+        FunctionRequest functionRequest = new FunctionRequest
+        {
+            action = "save",
+            slot_number = slotNumber,
+            save_row = row
+        };
 
-        using (UnityWebRequest request = new UnityWebRequest(url, "POST"))
+        byte[] body = Encoding.UTF8.GetBytes(JsonUtility.ToJson(functionRequest));
+
+        using (UnityWebRequest request = new UnityWebRequest(FunctionUrl, "POST"))
         {
             request.uploadHandler = new UploadHandlerRaw(body);
             request.downloadHandler = new DownloadHandlerBuffer();
-
             AddHeaders(request);
-            request.SetRequestHeader(
-                "Prefer",
-                "resolution=merge-duplicates,return=minimal");
 
             yield return request.SendWebRequest();
 
             if (request.result == UnityWebRequest.Result.Success)
             {
-                Debug.Log("Saved to slot " + slotNumber + ".");
+                Debug.Log("Saved securely to slot " + slotNumber + ".");
                 saveSucceeded = true;
             }
             else
@@ -311,16 +358,24 @@ public class SupabaseCloudSave : MonoBehaviour
 
         busy = true;
 
-        string url = TableUrl +
-            "?select=scene_name,save_version,save_data" +
-            "&user_id=eq." +
-            Uri.EscapeDataString(AuthSession.UserId) +
-            "&slot_number=eq." + slotNumber +
-            "&limit=1";
-
-        using (UnityWebRequest request = UnityWebRequest.Get(url))
+        FunctionRequest functionRequest = new FunctionRequest
         {
+            action = "load",
+            slot_number = slotNumber
+        };
+
+        byte[] body =
+            Encoding.UTF8.GetBytes(JsonUtility.ToJson(functionRequest));
+
+        SaveRow loadedRow;
+
+        using (UnityWebRequest request =
+               new UnityWebRequest(FunctionUrl, "POST"))
+        {
+            request.uploadHandler = new UploadHandlerRaw(body);
+            request.downloadHandler = new DownloadHandlerBuffer();
             AddHeaders(request);
+
             yield return request.SendWebRequest();
 
             if (request.result != UnityWebRequest.Result.Success)
@@ -333,26 +388,23 @@ public class SupabaseCloudSave : MonoBehaviour
                 yield break;
             }
 
-            string wrappedJson =
-                "{\"items\":" + request.downloadHandler.text + "}";
+            FunctionResponse response =
+                JsonUtility.FromJson<FunctionResponse>(
+                    request.downloadHandler.text);
 
-            SaveRowArray response =
-                JsonUtility.FromJson<SaveRowArray>(wrappedJson);
+            loadedRow = response != null ? response.save_row : null;
+        }
 
-            if (response == null ||
-                response.items == null ||
-                response.items.Length == 0 ||
-                response.items[0].save_data == null)
-            {
-                Debug.LogWarning("That slot has no save data.");
-                busy = false;
-                yield break;
-            }
+        if (loadedRow == null || loadedRow.save_data == null)
+        {
+            Debug.LogWarning("That slot has no save data.");
+            busy = false;
+            yield break;
+        }
 
-            SaveRow loadedRow = response.items[0];
-
-            if (loadedRow.save_version != 1 ||
-                loadedRow.save_data.version != 1)
+        int saveVersion = loadedRow.save_data.version;
+        if ((saveVersion != 1 && saveVersion != 2 && saveVersion != 3) ||
+            loadedRow.save_version != saveVersion)
             {
                 Debug.LogError("This save uses an unsupported version.");
                 busy = false;
@@ -388,6 +440,32 @@ public class SupabaseCloudSave : MonoBehaviour
             {
                 QuestManager.Instance.ImportSaveData(
                     loadedRow.save_data.quests);
+            }
+
+            if (GameStateManager.Instance != null)
+            {
+                GameStateManager.Instance.ImportPartyProgress(
+                    loadedRow.save_data.unlockedCharacterIds,
+                    loadedRow.save_data.characters);
+
+                if (saveVersion >= 3)
+                    GameStateManager.Instance.SetCoinsFromSave(
+                        loadedRow.save_data.coins);
+            }
+
+            ImportUnlockedCharacterIds(
+                loadedRow.save_data.unlockedCharacterIds);
+
+            if (saveVersion >= 2)
+            {
+                InventoryManager inventory = InventoryManager.Instance;
+                if (inventory == null)
+                    inventory = FindFirstObjectByType<InventoryManager>();
+                if (inventory != null && loadedRow.save_data.inventory != null)
+                    inventory.ImportSaveData(loadedRow.save_data.inventory);
+                ImportCharacterProgress(
+                    loadedRow.save_data.characters,
+                    inventory);
             }
 
             if (loadedRow.save_data.playerPosition != null)
@@ -426,9 +504,162 @@ public class SupabaseCloudSave : MonoBehaviour
             }
 
             suppressSceneAutoSave = false;
-        }
 
         busy = false;
+    }
+
+    private List<string> ExportUnlockedCharacterIds()
+    {
+        List<string> ids = new List<string>();
+        BattleCombatant[] combatants = FindObjectsByType<BattleCombatant>(
+            FindObjectsInactive.Include,
+            FindObjectsSortMode.None);
+
+        foreach (BattleCombatant combatant in combatants)
+        {
+            if (combatant != null && combatant.UnlockedForParty &&
+                !string.IsNullOrWhiteSpace(combatant.CharacterId))
+            {
+                ids.Add(combatant.CharacterId);
+            }
+        }
+
+        if (combatants.Length == 0 &&
+            GameStateManager.Instance != null &&
+            GameStateManager.Instance.HasPartySnapshot)
+        {
+            return GameStateManager.Instance.GetUnlockedCharacterIds();
+        }
+
+        return ids;
+    }
+
+    private List<InventoryItemSaveData> ExportInventoryItems()
+    {
+        InventoryManager inventory = InventoryManager.Instance;
+        if (inventory == null)
+            inventory = FindFirstObjectByType<InventoryManager>();
+
+        return inventory != null
+            ? inventory.ExportSaveData()
+            : null;
+    }
+
+    private List<CharacterProgressSaveData> ExportCharacterProgress()
+    {
+        List<CharacterProgressSaveData> savedCharacters = new List<CharacterProgressSaveData>();
+        BattleCombatant[] combatants = FindObjectsByType<BattleCombatant>(
+            FindObjectsInactive.Include,
+            FindObjectsSortMode.None);
+
+        foreach (BattleCombatant combatant in combatants)
+        {
+            // Enemies also use BattleCombatant, but only stable party IDs are saved here.
+            if (combatant == null || combatant.Stats == null ||
+                string.IsNullOrWhiteSpace(combatant.CharacterId)) continue;
+            CharacterStats stats = combatant.Stats;
+            CharacterProgressSaveData saved = new CharacterProgressSaveData
+            {
+                characterId = combatant.CharacterId,
+                level = stats.level,
+                currentXP = stats.currentXP,
+                currentHP = stats.currentHP,
+                currentMana = stats.currentMana,
+                isManaAwakened = stats.isManaAwakened
+            };
+
+            EquipmentManager equipment = combatant.GetComponent<EquipmentManager>();
+            if (equipment != null)
+            {
+                foreach (ItemData item in equipment.equippedItems)
+                    if (item != null && !string.IsNullOrWhiteSpace(item.itemId))
+                        saved.equippedItemIds.Add(item.itemId);
+            }
+            savedCharacters.Add(saved);
+        }
+
+        if (savedCharacters.Count == 0 &&
+            GameStateManager.Instance != null &&
+            GameStateManager.Instance.HasPartySnapshot)
+        {
+            return GameStateManager.Instance.GetCharacterProgress();
+        }
+
+        return savedCharacters;
+    }
+
+    private void ImportCharacterProgress(
+        List<CharacterProgressSaveData> savedCharacters,
+        InventoryManager inventory)
+    {
+        if (savedCharacters == null) return;
+
+        BattleCombatant[] combatants = FindObjectsByType<BattleCombatant>(
+            FindObjectsInactive.Include,
+            FindObjectsSortMode.None);
+
+        foreach (CharacterProgressSaveData saved in savedCharacters)
+        {
+            if (saved == null || string.IsNullOrWhiteSpace(saved.characterId)) continue;
+            foreach (BattleCombatant combatant in combatants)
+            {
+                if (combatant == null || combatant.Stats == null) continue;
+                bool matchesId = string.Equals(
+                    combatant.CharacterId,
+                    saved.characterId,
+                    StringComparison.OrdinalIgnoreCase);
+                bool matchesName = string.Equals(
+                    combatant.Stats.characterName,
+                    saved.characterId,
+                    StringComparison.OrdinalIgnoreCase);
+                if (!matchesId && !matchesName) continue;
+
+                EquipmentManager equipment = combatant.GetComponent<EquipmentManager>();
+                if (equipment != null && saved.equippedItemIds != null && inventory != null)
+                {
+                    equipment.equippedItems.Clear();
+                    foreach (string itemId in saved.equippedItemIds)
+                    {
+                        ItemData item = inventory.FindEquipmentById(itemId);
+                        if (item != null) equipment.equippedItems.Add(item);
+                        else Debug.LogWarning("Could not restore equipped item ID: " + itemId);
+                    }
+                }
+
+                CharacterStats stats = combatant.Stats;
+                stats.level = Mathf.Clamp(saved.level, 1, CharacterStats.MAX_LEVEL);
+                stats.isManaAwakened = saved.isManaAwakened;
+                stats.xpToNextLevel = stats.CalculateXPForLevel(stats.level);
+                stats.currentXP = stats.level >= CharacterStats.MAX_LEVEL
+                    ? 0
+                    : Mathf.Clamp(saved.currentXP, 0, Mathf.Max(0, stats.xpToNextLevel - 1));
+                stats.currentHP = Mathf.Clamp(saved.currentHP, 0, stats.GetMaxHP());
+                stats.currentMana = Mathf.Clamp(saved.currentMana, 0, stats.GetMaxMana());
+                break;
+            }
+        }
+    }
+
+    private void ImportUnlockedCharacterIds(List<string> savedIds)
+    {
+        // Older saves did not contain this field, so keep Inspector defaults.
+        if (savedIds == null || savedIds.Count == 0)
+            return;
+
+        HashSet<string> unlocked = new HashSet<string>(
+            savedIds,
+            StringComparer.OrdinalIgnoreCase);
+
+        BattleCombatant[] combatants = FindObjectsByType<BattleCombatant>(
+            FindObjectsInactive.Include,
+            FindObjectsSortMode.None);
+
+        foreach (BattleCombatant combatant in combatants)
+        {
+            if (combatant != null)
+                combatant.SetUnlockedForParty(
+                    unlocked.Contains(combatant.CharacterId));
+        }
     }
 
     private void HandleSceneLoaded(Scene scene, LoadSceneMode mode)
@@ -441,6 +672,7 @@ public class SupabaseCloudSave : MonoBehaviour
             scene.name == "Login" ||
             scene.name == "Register" ||
             scene.name == "Settings")
+            
         {
             if (autoSaveCoroutine != null)
             {
@@ -462,7 +694,7 @@ public class SupabaseCloudSave : MonoBehaviour
 
     public void RequestAutoSave()
     {
-        if (suppressSceneAutoSave)
+        if (suppressSceneAutoSave || BattleManager.IsBattleActive)
             return;
 
         if (autoSaveCoroutine != null)

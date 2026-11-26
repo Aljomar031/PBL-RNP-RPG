@@ -1,0 +1,367 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbb731d168e04b13b84d526b1ed108de, type: 3}
+  m_Name: Quest Hint Data
+  m_EditorClassIdentifier: 
+  locations:
+  - sceneName: Village_Main_Center
+    displayName: Village Center
+  - sceneName: Village Center Inside
+    displayName: Village Center Interior
+  - sceneName: Church
+    displayName: Church
+  - sceneName: Barracks
+    displayName: Barracks
+  - sceneName: Titania_Workshop
+    displayName: Workshop
+  - sceneName: Hill
+    displayName: Village Hill
+  - sceneName: Forest_1
+    displayName: 'Great Forest: Village Edge'
+  - sceneName: Forest_2
+    displayName: 'Great Forest: Eastern Trail'
+  - sceneName: Forest_3
+    displayName: 'Great Forest: Canopy Path'
+  - sceneName: Forest_4
+    displayName: 'Great Forest: Deepwood'
+  - sceneName: Cave
+    displayName: Cave Entrance
+  - sceneName: Cave 1st floor
+    displayName: 1st floor
+  - sceneName: Cave Lab
+    displayName: Lab
+  - sceneName: Cave Prison
+    displayName: Prison
+  - sceneName: Corrupted_Forest_1
+    displayName: 'Corrupted Forest: Sample Clearing'
+  - sceneName: Corrupted_Forest_2
+    displayName: 'Corrupted Forest: Blighted Thicket'
+  - sceneName: Corrupted_Forest_3
+    displayName: 'Corrupted Forest: Cave Approach'
+  - sceneName: Corrupted_Forest_4
+    displayName: 'Corrupted Forest: Inner Blight'
+  - sceneName: Corrupted_Pillar_1
+    displayName: 'Corrupted Pillar: Site 1'
+  - sceneName: Corrupted_Pillar_2
+    displayName: 'Corrupted Pillar: Site 2'
+  - sceneName: Corrupted_Pillar_3
+    displayName: 'Corrupted Pillar: Site 3'
+  connections:
+  - fromScene: Village_Main_Center
+    toScene: Church
+    cost: 1
+    twoWay: 1
+  - fromScene: Village_Main_Center
+    toScene: Barracks
+    cost: 1
+    twoWay: 1
+  - fromScene: Village_Main_Center
+    toScene: Titania_Workshop
+    cost: 1
+    twoWay: 1
+  - fromScene: Village_Main_Center
+    toScene: Hill
+    cost: 1
+    twoWay: 1
+  - fromScene: Village_Main_Center
+    toScene: Village Center Inside
+    cost: 1
+    twoWay: 1
+  - fromScene: Village_Main_Center
+    toScene: Forest_1
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_1
+    toScene: Forest_2
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_1
+    toScene: Forest_3
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_1
+    toScene: Forest_4
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_2
+    toScene: Corrupted_Forest_3
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_3
+    toScene: Corrupted_Forest_2
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_4
+    toScene: Corrupted_Forest_1
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_4
+    toScene: Corrupted_Forest_4
+    cost: 1
+    twoWay: 1
+  - fromScene: Corrupted_Forest_3
+    toScene: Cave
+    cost: 1
+    twoWay: 1
+  - fromScene: Cave
+    toScene: Cave 1st floor
+    cost: 1
+    twoWay: 1
+  - fromScene: Cave 1st floor
+    toScene: Cave Lab
+    cost: 1
+    twoWay: 1
+  - fromScene: Cave Lab
+    toScene: Cave Prison
+    cost: 1
+    twoWay: 1
+  - fromScene: Corrupted_Forest_1
+    toScene: Corrupted_Pillar_1
+    cost: 1
+    twoWay: 1
+  - fromScene: Corrupted_Forest_3
+    toScene: Corrupted_Pillar_2
+    cost: 1
+    twoWay: 1
+  - fromScene: Corrupted_Forest_4
+    toScene: Corrupted_Pillar_3
+    cost: 1
+    twoWay: 1
+  - fromScene: FInal_Battle
+    toScene: Forest_4
+    cost: 1
+    twoWay: 0
+  questObjectives:
+  - questID: Mission one
+    stageID: 
+    questTitle: Meet Yunalia
+    objective: Go Meet Yunalia in the Church.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Church
+  - questID: Mission two
+    stageID: 1
+    questTitle: Village Center Raid
+    objective: Go at the Village Gate.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Village_Main_Center
+  - questID: Mission two
+    stageID: 
+    questTitle: "Titania\u2019s Workshop"
+    objective: Find Titania at her workshop and ask her about the corruption.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Titania_Workshop
+  - questID: Act 2 Mission 1
+    stageID: 
+    questTitle: "Titania\u2019s Workshop"
+    objective: "Head to Titania\u2019s workshop to hear the news."
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Titania_Workshop
+  - questID: Act 2 Mission 2
+    stageID: 
+    questTitle: Convince the Head Guard
+    objective: Go with Erebous to the barracks and Convince the Head Guard.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Barracks
+  - questID: Act 2 Mission 3
+    stageID: MeetHeadGuard
+    questTitle: Whispers Beneath the Canopy
+    objective: Speak with the Head Guard at the barracks.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Barracks
+  - questID: Act 2 Mission 3
+    stageID: ReachForest2
+    questTitle: Whispers Beneath the Canopy
+    objective: 'Collect a corruption sample in Corrupted Forest: Sample Clearing.'
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Corrupted_Forest_1
+  - questID: Act 2 Mission 3
+    stageID: ReturnToVillage
+    questTitle: Whispers Beneath the Canopy
+    objective: Return to the Barracks and talk to the Head Guard.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Barracks
+  - questID: Act 2 Mission 3
+    stageID: TakeSampleToTitania
+    questTitle: Whispers Beneath the Canopy
+    objective: Take the recovered sample to Titania at her workshop.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Titania_Workshop
+  - questID: Act 2 Mission 4
+    stageID: CollectSpecialPlants
+    questTitle: Crafting filters
+    objective: Collect 15 special flowers in Forest 1.
+    trackedItemQuestID: Act 2 Mission 4
+    trackedItemID: Special Plant
+    trackedItemTarget: 15
+    destinationScene: Forest_1
+  - questID: Act 2 Mission 4
+    stageID: TalkToYunalia
+    questTitle: Crafting filters
+    objective: Hear Yunalia report the unfamiliar monster sighting.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Forest_1
+  - questID: Act 2 Final Mission
+    stageID: InvestigateSightings
+    questTitle: The New Trail
+    objective: Investigate the suspicious monster sightings in Corrupted Forest 3.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Corrupted_Forest_3
+  - questID: Act 2 Final Mission
+    stageID: AtCaveEntrance
+    questTitle: The New Trail
+    objective: Approach the cave and assess the entrance.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Corrupted_Forest_3
+  - questID: Act 2 Final Mission
+    stageID: EnterCave
+    questTitle: The New Trail
+    objective: Enter the cave and investigate the concentrated dark mana.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Cave
+  - questID: Act 2 Final Mission
+    stageID: InsideCaveDialogue
+    questTitle: The New Trail
+    objective: Check the concentrated dark mana near the cave entrance.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Cave
+  - questID: Act 2 Final Mission
+    stageID: ExploreCave
+    questTitle: The New Trail
+    objective: Move to the cave's first floor and investigate the figures ahead.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Cave 1st floor
+  - questID: Act 2 Final Mission
+    stageID: FindLabKey
+    questTitle: The New Trail
+    objective: Find the key to the hidden laboratory door.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Cave 1st floor
+  - questID: Act 2 Final Mission
+    stageID: EnterLab
+    questTitle: The New Trail
+    objective: Find a way further into the cave.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Cave Lab
+  - questID: Act 2 Final Mission
+    stageID: FindLaos
+    questTitle: The New Trail
+    objective: Investigate the figures ahead.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Cave Lab
+  - questID: Act 2 Final Mission
+    stageID: BattleLaos
+    questTitle: The New Trail
+    objective: Face the Ouroboros leader.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Cave Lab
+  - questID: Final Act Mission 2
+    stageID: ReportToHeadGuard
+    questTitle: Revitalization of Will
+    objective: Report the failed expedition to the Head Guard.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Barracks
+  - questID: Final Act Mission 2
+    stageID: RescueBriefing
+    questTitle: Revitalization of Will
+    objective: Hear the rescue party's plan.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Barracks
+  - questID: Final Act Mission 1
+    stageID: AwakenInPrison
+    questTitle: The World Ouroboros Seeks to Create
+    objective: Learn what Ouroboros plans to do.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Cave Lab
+  - questID: Breaking Free
+    stageID: EscapePrison
+    questTitle: Breaking Free
+    objective: Escape the prison.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Cave Prison
+  - questID: Breaking Free
+    stageID: EscapeLab
+    questTitle: Breaking Free
+    objective: Fight your way through the laboratory.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Cave Lab
+  - questID: Breaking Free
+    stageID: EscapeFirstFloor
+    questTitle: Breaking Free
+    objective: Find a way out of the cave.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Cave 1st floor
+  - questID: Breaking Free
+    stageID: OneLastConfrontation
+    questTitle: Breaking Free
+    objective: Reach the cave entrance.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Cave
+  - questID: Breaking Free
+    stageID: PartyReunion
+    questTitle: Breaking Free
+    objective: Reunite with Yunalia and the others.
+    trackedItemQuestID: 
+    trackedItemID: 
+    trackedItemTarget: 0
+    destinationScene: Cave

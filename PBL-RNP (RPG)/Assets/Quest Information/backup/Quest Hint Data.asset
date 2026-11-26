@@ -1,0 +1,216 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbb731d168e04b13b84d526b1ed108de, type: 3}
+  m_Name: Quest Hint Data
+  m_EditorClassIdentifier: 
+  locations:
+  - sceneName: Village_Main_Center
+    displayName: Village Center
+  - sceneName: Church
+    displayName: Church
+  - sceneName: Barracks
+    displayName: Barracks
+  - sceneName: Titania_Workshop
+    displayName: Workshop
+  - sceneName: Forest_1
+    displayName: 'Great Forest: Village Edge'
+  - sceneName: Forest_2
+    displayName: 'Great Forest: Eastern Trail'
+  - sceneName: Forest_3
+    displayName: 'Great Forest: Canopy Path'
+  - sceneName: Forest_4
+    displayName: 'Great Forest: Deepwood'
+  - sceneName: Cave
+    displayName: Cave Entrance
+  - sceneName: Cave 1st floor
+    displayName: 1st floor
+  - sceneName: Cave Lab
+    displayName: Lab
+  - sceneName: Cave Prison
+    displayName: Prison
+  - sceneName: Corrupted_Forest_1
+    displayName: 'Corrupted Forest: Sample Clearing'
+  - sceneName: Corrupted_Forest_2
+    displayName: 'Corrupted Forest: Blighted Thicket'
+  - sceneName: Corrupted_Forest_3
+    displayName: 'Corrupted Forest: Cave Approach'
+  - sceneName: Corrupted_Forest_4
+    displayName: 'Corrupted Forest: Inner Blight'
+  - sceneName: Corrupted_Pillar_1
+    displayName: 'Corrupted Pillar: Site 1'
+  - sceneName: Corrupted_Pillar_2
+    displayName: 'Corrupted Pillar: Site 2'
+  - sceneName: Corrupted_Pillar_3
+    displayName: 'Corrupted Pillar: Site 3'
+  - sceneName: Final_Battle
+    displayName: Destroyed Section of Corrupted Forest
+  connections:
+  - fromScene: Village_Main_Center
+    toScene: Church
+    cost: 1
+    twoWay: 1
+  - fromScene: Village_Main_Center
+    toScene: Barracks
+    cost: 1
+    twoWay: 1
+  - fromScene: Village_Main_Center
+    toScene: Titania_Workshop
+    cost: 1
+    twoWay: 1
+  - fromScene: Village_Main_Center
+    toScene: Forest_1
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_1
+    toScene: Forest_2
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_1
+    toScene: Forest_3
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_1
+    toScene: Forest_4
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_2
+    toScene: Forest_3
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_2
+    toScene: Forest_4
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_3
+    toScene: Forest_4
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_2
+    toScene: Corrupted_Forest_1
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_2
+    toScene: Corrupted_Forest_2
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_2
+    toScene: Corrupted_Forest_3
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_2
+    toScene: Corrupted_Forest_4
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_3
+    toScene: Corrupted_Forest_1
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_3
+    toScene: Corrupted_Forest_2
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_3
+    toScene: Corrupted_Forest_3
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_3
+    toScene: Corrupted_Forest_4
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_4
+    toScene: Corrupted_Forest_1
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_4
+    toScene: Corrupted_Forest_2
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_4
+    toScene: Corrupted_Forest_3
+    cost: 1
+    twoWay: 1
+  - fromScene: Forest_4
+    toScene: Corrupted_Forest_4
+    cost: 1
+    twoWay: 1
+  - fromScene: Corrupted_Forest_4
+    toScene: Cave
+    cost: 1
+    twoWay: 1
+  - fromScene: Cave
+    toScene: Cave 1st floor
+    cost: 1
+    twoWay: 1
+  - fromScene: Cave 1st floor
+    toScene: Cave Lab
+    cost: 1
+    twoWay: 1
+  - fromScene: Cave Lab
+    toScene: Cave Prison
+    cost: 1
+    twoWay: 1
+  - fromScene: Corrupted_Forest_2
+    toScene: Corrupted_Pillar_1
+    cost: 1
+    twoWay: 1
+  - fromScene: Corrupted_Forest_3
+    toScene: Corrupted_Pillar_2
+    cost: 1
+    twoWay: 1
+  - fromScene: Corrupted_Forest_4
+    toScene: Corrupted_Pillar_3
+    cost: 1
+    twoWay: 1
+  - fromScene: Corrupted_Forest_1
+    toScene: Final_Battle
+    cost: 1
+    twoWay: 0
+  questObjectives:
+  - questID: Mission one
+    stageID: 
+    questTitle: Meet Yunalia
+    objective: Go Meet Yunalia in the Church.
+    destinationScene: Church
+  - questID: Mission two
+    stageID: 1
+    questTitle: Village Center Raid
+    objective: Go at the Village Gate.
+    destinationScene: Village_Main_Center
+  - questID: Mission two
+    stageID: 
+    questTitle: "Titania\u2019s Workshop"
+    objective: Find Titania at her workshop and ask her about the corruption.
+    destinationScene: Titania_Workshop
+  - questID: Act 2 Mission 1
+    stageID: 
+    questTitle: "Titania\u2019s Workshop"
+    objective: "Head to Titania\u2019s workshop to hear the news."
+    destinationScene: Titania_Workshop
+  - questID: Act 2 Mission 2
+    stageID: 
+    questTitle: Convince the Head Guard
+    objective: Go with Erebous to the barracks and Convince the Head Guard.
+    destinationScene: Barracks
+  - questID: Act 2 Mission 3
+    stageID: 
+    questTitle: Whispers Beneath the Canopy
+    objective: "1. Speak with the Head Guard at the barracks. \n2. Travel through
+      Forest 2 to the corrupted site. \n3. Investigate why the creatures are gathering
+      and collect a sample if it\u2019s safe. \n4. Return to the Head Guard with
+      your findings."
+    destinationScene: Barracks
+  - questID: Act 2 Mission 3
+    stageID: ReachForest2
+    questTitle: Whispers Beneath the Canopy
+    objective: 'Travel through Great Forest: Eastern Trail to Corrupted Forest: Sample
+      Clearing and investigate the creatures.'
+    destinationScene: Corrupted_Forest_1

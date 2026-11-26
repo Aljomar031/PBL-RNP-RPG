@@ -1,0 +1,1286 @@
+fileFormatVersion: 2
+guid: 2eeb9d131a311444e966c96e5a9276f9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7715902669962471744
+    second: LAB assets_0
+  - first:
+      213: -5395646094305848638
+    second: LAB assets_1
+  - first:
+      213: 8533413960838731253
+    second: LAB assets_2
+  - first:
+      213: 7468014060422410888
+    second: LAB assets_3
+  - first:
+      213: -3947407869710085391
+    second: LAB assets_4
+  - first:
+      213: 6325464234237736352
+    second: LAB assets_5
+  - first:
+      213: -9111464990609430071
+    second: LAB assets_6
+  - first:
+      213: -3155008466171995386
+    second: LAB assets_7
+  - first:
+      213: -8996617119188139390
+    second: LAB assets_8
+  - first:
+      213: 2096606610802654578
+    second: LAB assets_9
+  - first:
+      213: -6742746588825454352
+    second: LAB assets_10
+  - first:
+      213: -3764266647417048784
+    second: LAB assets_11
+  - first:
+      213: 288794750939213450
+    second: LAB assets_12
+  - first:
+      213: -1406344389213026310
+    second: LAB assets_13
+  - first:
+      213: -2820755860935930104
+    second: LAB assets_14
+  - first:
+      213: 7720157377750833081
+    second: LAB assets_15
+  - first:
+      213: -7630113512252622802
+    second: LAB assets_16
+  - first:
+      213: 7539641301075447194
+    second: LAB assets_17
+  - first:
+      213: 8263893565812939284
+    second: LAB assets_18
+  - first:
+      213: 9107551185544575212
+    second: LAB assets_19
+  - first:
+      213: -1169815395922534596
+    second: LAB assets_20
+  - first:
+      213: -7444313223586581443
+    second: LAB assets_21
+  - first:
+      213: -5967150631038023905
+    second: LAB assets_22
+  - first:
+      213: -8723391553837398734
+    second: LAB assets_23
+  - first:
+      213: -1952877394360015617
+    second: LAB assets_24
+  - first:
+      213: 4455427233077979868
+    second: LAB assets_25
+  - first:
+      213: -4946781788101461855
+    second: LAB assets_26
+  - first:
+      213: -1391281803610953403
+    second: LAB assets_27
+  - first:
+      213: 1365612730658690619
+    second: LAB assets_28
+  - first:
+      213: -4692369936194300825
+    second: LAB assets_29
+  - first:
+      213: 4269497342313775438
+    second: LAB assets_30
+  - first:
+      213: 256639868286404160
+    second: LAB assets_31
+  - first:
+      213: -3564170799926836452
+    second: LAB assets_32
+  - first:
+      213: -2357021441176003300
+    second: LAB assets_33
+  - first:
+      213: -7057621910360551590
+    second: LAB assets_34
+  - first:
+      213: 3363618786039968441
+    second: LAB assets_35
+  - first:
+      213: -6719995391748068653
+    second: LAB assets_36
+  - first:
+      213: -6057109222122821532
+    second: LAB assets_37
+  - first:
+      213: 910083686734114211
+    second: LAB assets_38
+  - first:
+      213: 8059238184411825194
+    second: LAB assets_39
+  - first:
+      213: -2777988576999870992
+    second: LAB assets_40
+  - first:
+      213: 5248149632444065936
+    second: LAB assets_41
+  - first:
+      213: -8813687805635072900
+    second: LAB assets_42
+  - first:
+      213: 9030194017254882094
+    second: LAB assets_43
+  - first:
+      213: 6988146163604361870
+    second: LAB assets_44
+  - first:
+      213: -7885277137655903888
+    second: LAB assets_45
+  - first:
+      213: 1150063206413847432
+    second: LAB assets_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LAB assets_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 260
+        width: 108
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6166bf66b9be490800000000000000
+      internalID: -7715902669962471744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_1
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 264
+        width: 87
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c21d2fe670de15b0800000000000000
+      internalID: -5395646094305848638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_2
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 260
+        width: 49
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5d62119c6cc6670800000000000000
+      internalID: 8533413960838731253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_3
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 260
+        width: 48
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882b9118837b3a760800000000000000
+      internalID: 7468014060422410888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_4
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 260
+        width: 48
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2595ee47df739c0800000000000000
+      internalID: -3947407869710085391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_5
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 305
+        width: 67
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5bd21153098c750800000000000000
+      internalID: 6325464234237736352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_6
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 305
+        width: 60
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9215b9dd29d8180800000000000000
+      internalID: -9111464990609430071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_7
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 249
+        width: 34
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60bd77614882734d0800000000000000
+      internalID: -3155008466171995386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_8
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 252
+        width: 72
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282c79e6568952380800000000000000
+      internalID: -8996617119188139390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_9
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 248
+        width: 55
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27db0aeaa94a81d10800000000000000
+      internalID: 2096606610802654578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_10
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 213
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8f49ab3b3fc62a0800000000000000
+      internalID: -6742746588825454352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_11
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 213
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0313bd89d63a2cbc0800000000000000
+      internalID: -3764266647417048784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_12
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 213
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8eaabebb41020400800000000000000
+      internalID: 288794750939213450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_13
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 213
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af70819aa39ab7ce0800000000000000
+      internalID: -1406344389213026310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_14
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 213
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f00de4d79aad8d0800000000000000
+      internalID: -2820755860935930104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_15
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 213
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b713fe5b32832b60800000000000000
+      internalID: 7720157377750833081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_16
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 213
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28364acf246c1690800000000000000
+      internalID: -7630113512252622802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_17
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 213
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d477c01df22a860800000000000000
+      internalID: 7539641301075447194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_18
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 154
+        width: 70
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a9ae30a6f3fa270800000000000000
+      internalID: 8263893565812939284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_19
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 183
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce87214ac85846e70800000000000000
+      internalID: 9107551185544575212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_20
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 183
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f1149681bf3cfe0800000000000000
+      internalID: -1169815395922534596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_21
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 180
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34f067909c70b890800000000000000
+      internalID: -7444313223586581443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_22
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 180
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f170bbbcd1c603da0800000000000000
+      internalID: -5967150631038023905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_23
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 180
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23501eca99940f680800000000000000
+      internalID: -8723391553837398734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_24
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 182
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4e74b4b5cf5e4e0800000000000000
+      internalID: -1952877394360015617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_25
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 180
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdae63e667bd4dd30800000000000000
+      internalID: 4455427233077979868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_26
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 181
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a837d24c20895bb0800000000000000
+      internalID: -4946781788101461855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_27
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 154
+        width: 39
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549ed49229c21bce0800000000000000
+      internalID: -1391281803610953403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_28
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 146
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3699af0b81a3f210800000000000000
+      internalID: 1365612730658690619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_29
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 146
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7649a6e776a51eeb0800000000000000
+      internalID: -4692369936194300825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_30
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 146
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41461a463d404b30800000000000000
+      internalID: 4269497342313775438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_31
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 146
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0460a68b994cf8300800000000000000
+      internalID: 256639868286404160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_32
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 146
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c138a8f8a85898ec0800000000000000
+      internalID: -3564170799926836452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_33
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 150
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d99bebc7d2a4fd0800000000000000
+      internalID: -2357021441176003300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_34
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 146
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f02f1f34a4e0e90800000000000000
+      internalID: -7057621910360551590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_35
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 146
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b23eb5f679fdae20800000000000000
+      internalID: 3363618786039968441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_36
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 16
+        width: 118
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da28969bc7cdb2a0800000000000000
+      internalID: -6719995391748068653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_37
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 17
+        width: 74
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46860a12143d0fba0800000000000000
+      internalID: -6057109222122821532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_38
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 85
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad2aaf8a4441ac00800000000000000
+      internalID: 910083686734114211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_39
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 78
+        width: 71
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a248126dd6a28df60800000000000000
+      internalID: 8059238184411825194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_40
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 85
+        width: 66
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd64dd8b1a9279d0800000000000000
+      internalID: -2777988576999870992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_42
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 24
+        width: 65
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7cedef33ad7fa580800000000000000
+      internalID: -8813687805635072900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_44
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 21
+        width: 71
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82952839e1eaf060800000000000000
+      internalID: 6988146163604361870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LAB assets_45
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 19
+        width: 78
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079c286a83ed19290800000000000000
+      internalID: -7885277137655903888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cb5e5639a62602b4ab827fd70f71477f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LAB assets_0: -7715902669962471744
+      LAB assets_1: -5395646094305848638
+      LAB assets_10: -6742746588825454352
+      LAB assets_11: -3764266647417048784
+      LAB assets_12: 288794750939213450
+      LAB assets_13: -1406344389213026310
+      LAB assets_14: -2820755860935930104
+      LAB assets_15: 7720157377750833081
+      LAB assets_16: -7630113512252622802
+      LAB assets_17: 7539641301075447194
+      LAB assets_18: 8263893565812939284
+      LAB assets_19: 9107551185544575212
+      LAB assets_2: 8533413960838731253
+      LAB assets_20: -1169815395922534596
+      LAB assets_21: -7444313223586581443
+      LAB assets_22: -5967150631038023905
+      LAB assets_23: -8723391553837398734
+      LAB assets_24: -1952877394360015617
+      LAB assets_25: 4455427233077979868
+      LAB assets_26: -4946781788101461855
+      LAB assets_27: -1391281803610953403
+      LAB assets_28: 1365612730658690619
+      LAB assets_29: -4692369936194300825
+      LAB assets_3: 7468014060422410888
+      LAB assets_30: 4269497342313775438
+      LAB assets_31: 256639868286404160
+      LAB assets_32: -3564170799926836452
+      LAB assets_33: -2357021441176003300
+      LAB assets_34: -7057621910360551590
+      LAB assets_35: 3363618786039968441
+      LAB assets_36: -6719995391748068653
+      LAB assets_37: -6057109222122821532
+      LAB assets_38: 910083686734114211
+      LAB assets_39: 8059238184411825194
+      LAB assets_4: -3947407869710085391
+      LAB assets_40: -2777988576999870992
+      LAB assets_41: 5248149632444065936
+      LAB assets_42: -8813687805635072900
+      LAB assets_43: 9030194017254882094
+      LAB assets_44: 6988146163604361870
+      LAB assets_45: -7885277137655903888
+      LAB assets_46: 1150063206413847432
+      LAB assets_5: 6325464234237736352
+      LAB assets_6: -9111464990609430071
+      LAB assets_7: -3155008466171995386
+      LAB assets_8: -8996617119188139390
+      LAB assets_9: 2096606610802654578
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

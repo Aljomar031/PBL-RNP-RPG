@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: 60400a0c33b0b86448f62d40dafe7625
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1780581591531427791
+    second: Head Guard_0
+  - first:
+      213: 215801023672499377
+    second: Head Guard_1
+  - first:
+      213: 5977630978973065505
+    second: Head Guard_2
+  - first:
+      213: 3534081182408604285
+    second: Head Guard_3
+  - first:
+      213: 6215013558972772012
+    second: Head Guard_4
+  - first:
+      213: 2627027516603591320
+    second: Head Guard_5
+  - first:
+      213: -893433367615577997
+    second: Head Guard_6
+  - first:
+      213: -5462650994835227256
+    second: Head Guard_7
+  - first:
+      213: -5998144023045840009
+    second: Head Guard_8
+  - first:
+      213: 7822786536228188361
+    second: Head Guard_9
+  - first:
+      213: -3330920640492735592
+    second: Head Guard_10
+  - first:
+      213: 3087968171780131373
+    second: Head Guard_11
+  - first:
+      213: -2126281983715442874
+    second: Head Guard_12
+  - first:
+      213: -5379187166274184735
+    second: Head Guard_13
+  - first:
+      213: 3775792972101520651
+    second: Head Guard_14
+  - first:
+      213: 8592294032148034781
+    second: Head Guard_15
+  - first:
+      213: 3931154630316526723
+    second: Head Guard_16
+  - first:
+      213: 2252114799356304614
+    second: Head Guard_17
+  - first:
+      213: 6287332071806964011
+    second: Head Guard_18
+  - first:
+      213: -2825473240688533440
+    second: Head Guard_19
+  - first:
+      213: -2373464687284380056
+    second: Head Guard_20
+  - first:
+      213: 8897232659269117084
+    second: Head Guard_21
+  - first:
+      213: -3274907760576702215
+    second: Head Guard_22
+  - first:
+      213: -7314333595974712571
+    second: Head Guard_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Head Guard_0
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1352
+        width: 295
+        height: 440
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1386b27f97a1a47e0800000000000000
+      internalID: -1780581591531427791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_1
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 1352
+        width: 295
+        height: 440
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc3a2e33edaef200800000000000000
+      internalID: 215801023672499377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_2
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 1352
+        width: 294
+        height: 440
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1216f0c54bfc4f250800000000000000
+      internalID: 5977630978973065505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_3
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1352
+        width: 294
+        height: 440
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a7bdc6c149b0130800000000000000
+      internalID: 3534081182408604285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_4
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1352
+        width: 293
+        height: 440
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caeeec047e9204650800000000000000
+      internalID: 6215013558972772012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_5
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 1352
+        width: 319
+        height: 440
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a65569b93157420800000000000000
+      internalID: 2627027516603591320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_6
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 900
+        width: 295
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370eac4f513e993f0800000000000000
+      internalID: -893433367615577997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_7
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 900
+        width: 297
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d79e0dcd3c034b0800000000000000
+      internalID: -5462650994835227256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_8
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 900
+        width: 269
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77368b26acf42cca0800000000000000
+      internalID: -5998144023045840009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_9
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 900
+        width: 270
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0f69568ee109c60800000000000000
+      internalID: 7822786536228188361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_10
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 900
+        width: 269
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893f960535136c1d0800000000000000
+      internalID: -3330920640492735592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_11
+      rect:
+        serializedVersion: 2
+        x: 2128
+        y: 900
+        width: 269
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2acaa401baaada20800000000000000
+      internalID: 3087968171780131373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_12
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 443
+        width: 270
+        height: 431
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ff3542dcded72e0800000000000000
+      internalID: -2126281983715442874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_13
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 442
+        width: 271
+        height: 432
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e913edb5c94955b0800000000000000
+      internalID: -5379187166274184735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_14
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 442
+        width: 270
+        height: 431
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d078ff3bf466430800000000000000
+      internalID: 3775792972101520651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_15
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 442
+        width: 270
+        height: 432
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd474e7f5e5fd3770800000000000000
+      internalID: 8592294032148034781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_16
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 442
+        width: 296
+        height: 432
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c0621ee444e8630800000000000000
+      internalID: 3931154630316526723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_17
+      rect:
+        serializedVersion: 2
+        x: 2084
+        y: 442
+        width: 296
+        height: 432
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec58015a7e114f10800000000000000
+      internalID: 2252114799356304614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 341
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2199f42537114750800000000000000
+      internalID: 6287332071806964011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_19
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 0
+        width: 297
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040636ebe07e9c8d0800000000000000
+      internalID: -2825473240688533440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_20
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 0
+        width: 272
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e1b7b2172cf0fd0800000000000000
+      internalID: -2373464687284380056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_21
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 0
+        width: 271
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c946dbbc6f1597b70800000000000000
+      internalID: 8897232659269117084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_22
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 0
+        width: 270
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f8d7a23eb03d82d0800000000000000
+      internalID: -3274907760576702215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head Guard_23
+      rect:
+        serializedVersion: 2
+        x: 2085
+        y: 0
+        width: 315
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 503c833f8544e7a90800000000000000
+      internalID: -7314333595974712571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6c8a459d7d08dd541b62afbc379915b0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Head Guard_0: -1780581591531427791
+      Head Guard_1: 215801023672499377
+      Head Guard_10: -3330920640492735592
+      Head Guard_11: 3087968171780131373
+      Head Guard_12: -2126281983715442874
+      Head Guard_13: -5379187166274184735
+      Head Guard_14: 3775792972101520651
+      Head Guard_15: 8592294032148034781
+      Head Guard_16: 3931154630316526723
+      Head Guard_17: 2252114799356304614
+      Head Guard_18: 6287332071806964011
+      Head Guard_19: -2825473240688533440
+      Head Guard_2: 5977630978973065505
+      Head Guard_20: -2373464687284380056
+      Head Guard_21: 8897232659269117084
+      Head Guard_22: -3274907760576702215
+      Head Guard_23: -7314333595974712571
+      Head Guard_3: 3534081182408604285
+      Head Guard_4: 6215013558972772012
+      Head Guard_5: 2627027516603591320
+      Head Guard_6: -893433367615577997
+      Head Guard_7: -5462650994835227256
+      Head Guard_8: -5998144023045840009
+      Head Guard_9: 7822786536228188361
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

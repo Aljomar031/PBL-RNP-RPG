@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c4a988aa1694514f8d6e76bf1b817ae, type: 3}
+  m_Name: Vanguard Bulwark
+  m_EditorClassIdentifier: Assembly-CSharp::Revitalization.Items.ItemData
+  itemId: 027
+  itemName: Vanguard Bulwark
+  description: Adds 8 Armor (AR), 6 Magic Resist (MR), and reflects 20% of incoming
+    damage through Thorns. Reduces Speed by 2.
+  icon: {fileID: 21300000, guid: a63b686bccdb483b903fc84a7c67936b, type: 3}
+  type: 1
+  rarity: 4
+  bonusAD: 0
+  bonusAP: 0
+  bonusAR: 8
+  bonusMR: 6
+  bonusSpeed: -2
+  bonusMaxMana: 0
+  bonusManaRegen: 0
+  bonusHealPct: 0
+  damageReflectPct: 0.2
+  appliesGrievousWoundsOnHit: 0
+  appliesGrievousWoundsWhenHit: 0
+  grievousWoundsCutPct: 0.4
+  statusDurationTurns: 2

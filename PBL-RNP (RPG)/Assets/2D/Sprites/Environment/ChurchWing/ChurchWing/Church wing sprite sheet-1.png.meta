@@ -1,0 +1,1242 @@
+fileFormatVersion: 2
+guid: 1c9a0a0e23ade9a4fa5f7aa2b80e8f01
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7693663415496675316
+    second: Church wing sprite sheet-1_0
+  - first:
+      213: 8469957888387922621
+    second: Church wing sprite sheet-1_1
+  - first:
+      213: 4236332320800459989
+    second: Church wing sprite sheet-1_2
+  - first:
+      213: -3998085310994416344
+    second: Church wing sprite sheet-1_3
+  - first:
+      213: 8386008100416763705
+    second: Church wing sprite sheet-1_4
+  - first:
+      213: 8813026052958520459
+    second: Church wing sprite sheet-1_5
+  - first:
+      213: 2766784087777431048
+    second: Church wing sprite sheet-1_6
+  - first:
+      213: 4920668541381661674
+    second: Church wing sprite sheet-1_7
+  - first:
+      213: -7092531300567780390
+    second: Church wing sprite sheet-1_8
+  - first:
+      213: -1487258705371751043
+    second: Church wing sprite sheet-1_9
+  - first:
+      213: 706190580407997770
+    second: Church wing sprite sheet-1_10
+  - first:
+      213: 4768662027804815006
+    second: Church wing sprite sheet-1_11
+  - first:
+      213: -3402528643355375769
+    second: Church wing sprite sheet-1_12
+  - first:
+      213: -7163343438979200369
+    second: Church wing sprite sheet-1_13
+  - first:
+      213: 3497188040596787513
+    second: Church wing sprite sheet-1_14
+  - first:
+      213: -768456794153375034
+    second: Church wing sprite sheet-1_15
+  - first:
+      213: 3577051891663045819
+    second: Church wing sprite sheet-1_16
+  - first:
+      213: 7683259293133927375
+    second: Church wing sprite sheet-1_17
+  - first:
+      213: -3906809948204827667
+    second: Church wing sprite sheet-1_18
+  - first:
+      213: -1895160573366762456
+    second: Church wing sprite sheet-1_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_0
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 546
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 583339db086fd9441834aaea38e7b778
+      internalID: -7693663415496675316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_1
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 540
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f3c24679085adc40a2b2a7f8e6f4ace
+      internalID: 8469957888387922621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_2
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 546
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 400a52a38331ec24fbd93bcc5bd543ae
+      internalID: 4236332320800459989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_3
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 432
+        width: 150
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d6c1fda4413ccb40b4313116ee5456d
+      internalID: -3998085310994416344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_4
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 534
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6293a95ce0136d458b01d0dc7fcecac
+      internalID: 8386008100416763705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_5
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 408
+        width: 172
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ba2a7d25430dde4a909f455ad68c6b3
+      internalID: 8813026052958520459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_6
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 480
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ac624ce5eaa5d74a9824f4aeb05c065
+      internalID: 2766784087777431048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_7
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 355
+        width: 36
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16a40065c8304e24e802097116feeae4
+      internalID: 4920668541381661674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_8
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 360
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c7aef45745907948be750ae4c49c3d3
+      internalID: -7092531300567780390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 348
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa57aab9bbdce6d41a1d3a3ea219e61c
+      internalID: -1487258705371751043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_10
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 381
+        width: 12
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58a270abf34db3647b0e26d6dcbee528
+      internalID: 706190580407997770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_11
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 304
+        width: 162
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87fa379491e547a4f97141a96dd59a60
+      internalID: 4768662027804815006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_12
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 300
+        width: 90
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81e1071b46cb57c40b6dcd94fcd9d089
+      internalID: -3402528643355375769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_13
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 384
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e84a2f1ad1e00c34589286aef9c76c0b
+      internalID: -7163343438979200369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_14
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 342
+        width: 24
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13a16116b6fb0a54a845497730535811
+      internalID: 3497188040596787513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_15
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 288
+        width: 48
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd5f88a8b1b89c54e92a7dce5be3559e
+      internalID: -768456794153375034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_16
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 301
+        width: 40
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9b3e464ba1fa6d4bb2e1044cb3a719b
+      internalID: 3577051891663045819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_17
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 306
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c21f89608173b4b4992b2d91ed8068d4
+      internalID: 7683259293133927375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_18
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 312
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e7d3b3177260aa488859b6ba9189d5c
+      internalID: -3906809948204827667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_19
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 156
+        width: 156
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34975fe8bd8c92b4199389f57b3c78c8
+      internalID: -1895160573366762456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_20
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 276
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0e6a2656fbfcae4ba11918f59ea0092
+      internalID: 411130765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_21
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 300
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e210983cd6de254a9a261cac002f5e4
+      internalID: -1915353210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_22
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 276
+        width: 4
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70a7c516d81575a4391c4563af52122a
+      internalID: -621026029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_23
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 156
+        width: 41
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b84b56569fff0bb44be38550401d8dd7
+      internalID: 283109318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_24
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 210
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b38fd8ad34aee554c86bfa71cf907c77
+      internalID: 706233212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_25
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 168
+        width: 48
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2974f0811f71fcb469fc93b45b7d6f47
+      internalID: -1979652352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_26
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 168
+        width: 66
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57fd389bac4909b41a1c8e08bdec79ad
+      internalID: -1468751075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_27
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 168
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08971464de5651f4e92632678d62aca2
+      internalID: -1320770061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_28
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 162
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b977e0cb541e6434f9b5709a98eff188
+      internalID: 162600032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_29
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 162
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3e65bc47dab70b43a4780adf49e397f
+      internalID: 310077129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_30
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 51
+        width: 102
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aefaf0b2d3c96b42bc5f01f50e28efc
+      internalID: 597529245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_31
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 84
+        width: 115
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71b132ac7a422944b924fe26202605cf
+      internalID: 1056900825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_32
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 144
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5afcd78481a1424aa05d116e7816811
+      internalID: -52003762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_33
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 129
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79be8a87775445d47a86759d7647ed7c
+      internalID: -1451552920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_34
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 97
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2444c148c983eff48866bee293ae095b
+      internalID: 1674343671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_35
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 91
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 938b67d0eab10c74ab319c4a27432262
+      internalID: -440413437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_36
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 75
+        width: 84
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4ee5f999767b4242bff93f19a50dd79
+      internalID: -359589293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_37
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 30
+        width: 64
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c516371c711bce43b9a2803136415fc
+      internalID: -1248322424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_38
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 84
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5c5106d0fc197442bd0669048877cab
+      internalID: -2050726817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_39
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 36
+        width: 17
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 541586ff70813ba41acb3c3b35beb970
+      internalID: -1661208336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_40
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 48
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6d2da4611affb64ca3b54f1b315c15a
+      internalID: -1973346000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_41
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 36
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70464ce4797cacf4a8fc1e0fad925083
+      internalID: -1236820092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_42
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 42
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0be63b5d76512f94f95ef10fc405dd88
+      internalID: 1471970152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_43
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 48
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e94c78488af50064d844926d23e95329
+      internalID: 1393249837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church wing sprite sheet-1_44
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 48
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2a3ba789d8f20a479694ded281c98ca
+      internalID: -91449513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dd786576613b0ca469fe8021c06b616c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: True
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":true,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Church wing sprite sheet-1_0: -7693663415496675316
+      Church wing sprite sheet-1_1: 8469957888387922621
+      Church wing sprite sheet-1_10: 706190580407997770
+      Church wing sprite sheet-1_11: 4768662027804815006
+      Church wing sprite sheet-1_12: -3402528643355375769
+      Church wing sprite sheet-1_13: -7163343438979200369
+      Church wing sprite sheet-1_14: 3497188040596787513
+      Church wing sprite sheet-1_15: -768456794153375034
+      Church wing sprite sheet-1_16: 3577051891663045819
+      Church wing sprite sheet-1_17: 7683259293133927375
+      Church wing sprite sheet-1_18: -3906809948204827667
+      Church wing sprite sheet-1_19: -1895160573366762456
+      Church wing sprite sheet-1_2: 4236332320800459989
+      Church wing sprite sheet-1_20: 411130765
+      Church wing sprite sheet-1_21: -1915353210
+      Church wing sprite sheet-1_22: -621026029
+      Church wing sprite sheet-1_23: 283109318
+      Church wing sprite sheet-1_24: 706233212
+      Church wing sprite sheet-1_25: -1979652352
+      Church wing sprite sheet-1_26: -1468751075
+      Church wing sprite sheet-1_27: -1320770061
+      Church wing sprite sheet-1_28: 162600032
+      Church wing sprite sheet-1_29: 310077129
+      Church wing sprite sheet-1_3: -3998085310994416344
+      Church wing sprite sheet-1_30: 597529245
+      Church wing sprite sheet-1_31: 1056900825
+      Church wing sprite sheet-1_32: -52003762
+      Church wing sprite sheet-1_33: -1451552920
+      Church wing sprite sheet-1_34: 1674343671
+      Church wing sprite sheet-1_35: -440413437
+      Church wing sprite sheet-1_36: -359589293
+      Church wing sprite sheet-1_37: -1248322424
+      Church wing sprite sheet-1_38: -2050726817
+      Church wing sprite sheet-1_39: -1661208336
+      Church wing sprite sheet-1_4: 8386008100416763705
+      Church wing sprite sheet-1_40: -1973346000
+      Church wing sprite sheet-1_41: -1236820092
+      Church wing sprite sheet-1_42: 1471970152
+      Church wing sprite sheet-1_43: 1393249837
+      Church wing sprite sheet-1_44: -91449513
+      Church wing sprite sheet-1_5: 8813026052958520459
+      Church wing sprite sheet-1_6: 2766784087777431048
+      Church wing sprite sheet-1_7: 4920668541381661674
+      Church wing sprite sheet-1_8: -7092531300567780390
+      Church wing sprite sheet-1_9: -1487258705371751043
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

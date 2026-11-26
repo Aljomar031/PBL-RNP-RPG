@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e150bb3c7c6092f43881853ca8943bfe, type: 3}
+  m_Name: Elixir of Vitality
+  m_EditorClassIdentifier: Assembly-CSharp::Revitalization.Items.ConsumableData
+  consumableName: Elixir of Vitality
+  description: Restores 45% of one ally's maximum HP. Healing bonuses increase the
+    amount restored, while Grievous Wounds can reduce it.
+  icon: {fileID: 21300000, guid: ee36a449490746918f6d650aa7f8d16e, type: 3}
+  rarity: 3
+  category: 0
+  maxStackSize: 5
+  usableOutsideCombat: 1
+  flatHealAmount: 0
+  percentMaxHPHeal: 0.45
+  flatManaRestore: 0
+  percentMaxManaRestore: 0
+  cleanseAllNegativeEffects: 0
+  statusesToCleanse: []
+  buffDurationTurns: 0
+  tempBonusAD: 0
+  tempBonusAP: 0
+  tempBonusAR: 0
+  tempBonusMR: 0
+  tempBonusSpeed: 0
+  tempBonusManaRegen: 0
+  throwableDamage: 0
+  throwableDamageType: 1
+  applyAntiHealPct: 0
+  antiHealDuration: 0
+  guaranteesFlee: 0

@@ -1,0 +1,1326 @@
+fileFormatVersion: 2
+guid: 1d12ea48679798c48ad8d5444e434b67
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6055246542133069216
+    second: WorkShap_0
+  - first:
+      213: 6705886252927325822
+    second: WorkShap_1
+  - first:
+      213: -7207269548204456313
+    second: WorkShap_2
+  - first:
+      213: 2635740377454144888
+    second: WorkShap_3
+  - first:
+      213: 8466714210845291673
+    second: WorkShap_4
+  - first:
+      213: -4951155709607489565
+    second: WorkShap_5
+  - first:
+      213: -1646450623178773498
+    second: WorkShap_6
+  - first:
+      213: -7548706059733491697
+    second: WorkShap_7
+  - first:
+      213: -8916645507923296695
+    second: WorkShap_8
+  - first:
+      213: -5628814052095554370
+    second: WorkShap_9
+  - first:
+      213: 4144616126770715744
+    second: WorkShap_10
+  - first:
+      213: -5705731251847728479
+    second: WorkShap_11
+  - first:
+      213: -6827450765476850199
+    second: WorkShap_12
+  - first:
+      213: 3920650993012089797
+    second: WorkShap_13
+  - first:
+      213: -67969674646983685
+    second: WorkShap_14
+  - first:
+      213: -5904869873660215965
+    second: WorkShap_15
+  - first:
+      213: 4088719653996260180
+    second: WorkShap_16
+  - first:
+      213: 1404006787320433987
+    second: WorkShap_17
+  - first:
+      213: 1316102797746487545
+    second: WorkShap_18
+  - first:
+      213: -1508821189354474
+    second: WorkShap_19
+  - first:
+      213: 5034564729476435242
+    second: WorkShap_20
+  - first:
+      213: 3467904961607314166
+    second: WorkShap_21
+  - first:
+      213: 4386787359407113134
+    second: WorkShap_22
+  - first:
+      213: -5887189473175813524
+    second: WorkShap_23
+  - first:
+      213: -8750588878472330187
+    second: WorkShap_24
+  - first:
+      213: 8858697880427445441
+    second: WorkShap_25
+  - first:
+      213: 7647516201607120343
+    second: WorkShap_26
+  - first:
+      213: -41821662784650523
+    second: WorkShap_27
+  - first:
+      213: 2142418150152262567
+    second: WorkShap_28
+  - first:
+      213: -3690405016786681604
+    second: WorkShap_29
+  - first:
+      213: -7686696275755326182
+    second: WorkShap_30
+  - first:
+      213: -1603977480528021475
+    second: WorkShap_31
+  - first:
+      213: -2528411910057486913
+    second: WorkShap_32
+  - first:
+      213: -1734986173659200679
+    second: WorkShap_33
+  - first:
+      213: 3622832911113791862
+    second: WorkShap_34
+  - first:
+      213: -1261363338528752776
+    second: WorkShap_35
+  - first:
+      213: -425857406270381879
+    second: WorkShap_36
+  - first:
+      213: 7187452197015840218
+    second: WorkShap_37
+  - first:
+      213: -8297250863438358360
+    second: WorkShap_38
+  - first:
+      213: 5624998426885878459
+    second: WorkShap_39
+  - first:
+      213: -7552842016631679358
+    second: WorkShap_40
+  - first:
+      213: -3737893886492115993
+    second: WorkShap_41
+  - first:
+      213: -7341303148553724647
+    second: WorkShap_42
+  - first:
+      213: 3631824151079707412
+    second: WorkShap_43
+  - first:
+      213: -957938927629629447
+    second: WorkShap_44
+  - first:
+      213: 8621150498518098456
+    second: WorkShap_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WorkShap_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 266
+        width: 137
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06afebc1a5177fba0800000000000000
+      internalID: -6055246542133069216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_1
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 299
+        width: 64
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7698e98408101d50800000000000000
+      internalID: 6705886252927325822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_2
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 296
+        width: 57
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78688ca1882aafb90800000000000000
+      internalID: -7207269548204456313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_3
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 297
+        width: 41
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87dee4698e7049420800000000000000
+      internalID: 2635740377454144888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_4
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 300
+        width: 74
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9947f2857bfcf7570800000000000000
+      internalID: 8466714210845291673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_5
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 296
+        width: 43
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3efc23d4d16f94bb0800000000000000
+      internalID: -4951155709607489565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_6
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 296
+        width: 43
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c6539a1e1a629e0800000000000000
+      internalID: -1646450623178773498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_7
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 288
+        width: 80
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f002fbb55db9d3790800000000000000
+      internalID: -7548706059733491697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_8
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 238
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e36282726b14480800000000000000
+      internalID: -8916645507923296695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_9
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 243
+        width: 57
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc0e1e317f62e1b0800000000000000
+      internalID: -5628814052095554370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_10
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 240
+        width: 66
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c168e7862a48930800000000000000
+      internalID: 4144616126770715744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_11
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 263
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a275cd18ab21d0b0800000000000000
+      internalID: -5705731251847728479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_12
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 263
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e59842c3b50041a0800000000000000
+      internalID: -6827450765476850199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_13
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 193
+        width: 102
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3a4ce3e43f86630800000000000000
+      internalID: 3920650993012089797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_14
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 192
+        width: 76
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfbea27e0f58e0ff0800000000000000
+      internalID: -67969674646983685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_15
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 242
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36db39f9220bd0ea0800000000000000
+      internalID: -5904869873660215965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_16
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 242
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45bea92ccdc0eb830800000000000000
+      internalID: 4088719653996260180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_17
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 127
+        width: 135
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34dc87cfbb80c7310800000000000000
+      internalID: 1404006787320433987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_18
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 128
+        width: 135
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0c393858cb34210800000000000000
+      internalID: 1316102797746487545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_19
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 127
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c9af03cb3aafff0800000000000000
+      internalID: -1508821189354474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_20
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 128
+        width: 15
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d472b72fd5ed540800000000000000
+      internalID: 5034564729476435242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_21
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 129
+        width: 54
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa2b675039702030800000000000000
+      internalID: 3467904961607314166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_22
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 127
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea382a67cdff0ec30800000000000000
+      internalID: 4386787359407113134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_23
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 130
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62cfe5ad508c4ea0800000000000000
+      internalID: -5887189473175813524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_24
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 129
+        width: 45
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5344c2317c9af8680800000000000000
+      internalID: -8750588878472330187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_25
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 18
+        width: 27
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc326f69ca60fa70800000000000000
+      internalID: 8858697880427445441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_26
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 18
+        width: 28
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d546d2977f612a60800000000000000
+      internalID: 7647516201607120343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_27
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 18
+        width: 37
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e20ec55b6b6b6ff0800000000000000
+      internalID: -41821662784650523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_28
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 18
+        width: 35
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3dc20e4f56bbd10800000000000000
+      internalID: 2142418150152262567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_29
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 18
+        width: 38
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf04c19903c09ccc0800000000000000
+      internalID: -3690405016786681604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_30
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 18
+        width: 26
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a15294b867e535590800000000000000
+      internalID: -7686696275755326182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_31
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 18
+        width: 38
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d18b66dcaf68db9e0800000000000000
+      internalID: -1603977480528021475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_32
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 18
+        width: 34
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5182f83c649ecd0800000000000000
+      internalID: -2528411910057486913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_33
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 19
+        width: 37
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95344d474471ce7e0800000000000000
+      internalID: -1734986173659200679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_34
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 18
+        width: 11
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679288b8653e64230800000000000000
+      internalID: 3622832911113791862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_35
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 69
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87bfa420abcbe7ee0800000000000000
+      internalID: -1261363338528752776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_36
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 57
+        width: 59
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0e84ef1fc071af0800000000000000
+      internalID: -425857406270381879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_37
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 76
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5ea3341b5feb360800000000000000
+      internalID: 7187452197015840218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_38
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 76
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a81478ec4e3adc80800000000000000
+      internalID: -8297250863438358360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_39
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 76
+        width: 39
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2f9a84442001e40800000000000000
+      internalID: 5624998426885878459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_40
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 20
+        width: 21
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286160ad33aee2790800000000000000
+      internalID: -7552842016631679358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_41
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 31
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb788f7055502cc0800000000000000
+      internalID: -3737893886492115993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_42
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 32
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d9ff9aea37e1a90800000000000000
+      internalID: -7341303148553724647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_43
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 32
+        width: 92
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4136acbb2d4d66230800000000000000
+      internalID: 3631824151079707412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_44
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 53
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f70e16ee97b4b2f0800000000000000
+      internalID: -957938927629629447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorkShap_45
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 31
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8126a5b93ba74a770800000000000000
+      internalID: 8621150498518098456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WorkShap_0: -6055246542133069216
+      WorkShap_1: 6705886252927325822
+      WorkShap_10: 4144616126770715744
+      WorkShap_11: -5705731251847728479
+      WorkShap_12: -6827450765476850199
+      WorkShap_13: 3920650993012089797
+      WorkShap_14: -67969674646983685
+      WorkShap_15: -5904869873660215965
+      WorkShap_16: 4088719653996260180
+      WorkShap_17: 1404006787320433987
+      WorkShap_18: 1316102797746487545
+      WorkShap_19: -1508821189354474
+      WorkShap_2: -7207269548204456313
+      WorkShap_20: 5034564729476435242
+      WorkShap_21: 3467904961607314166
+      WorkShap_22: 4386787359407113134
+      WorkShap_23: -5887189473175813524
+      WorkShap_24: -8750588878472330187
+      WorkShap_25: 8858697880427445441
+      WorkShap_26: 7647516201607120343
+      WorkShap_27: -41821662784650523
+      WorkShap_28: 2142418150152262567
+      WorkShap_29: -3690405016786681604
+      WorkShap_3: 2635740377454144888
+      WorkShap_30: -7686696275755326182
+      WorkShap_31: -1603977480528021475
+      WorkShap_32: -2528411910057486913
+      WorkShap_33: -1734986173659200679
+      WorkShap_34: 3622832911113791862
+      WorkShap_35: -1261363338528752776
+      WorkShap_36: -425857406270381879
+      WorkShap_37: 7187452197015840218
+      WorkShap_38: -8297250863438358360
+      WorkShap_39: 5624998426885878459
+      WorkShap_4: 8466714210845291673
+      WorkShap_40: -7552842016631679358
+      WorkShap_41: -3737893886492115993
+      WorkShap_42: -7341303148553724647
+      WorkShap_43: 3631824151079707412
+      WorkShap_44: -957938927629629447
+      WorkShap_45: 8621150498518098456
+      WorkShap_5: -4951155709607489565
+      WorkShap_6: -1646450623178773498
+      WorkShap_7: -7548706059733491697
+      WorkShap_8: -8916645507923296695
+      WorkShap_9: -5628814052095554370
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

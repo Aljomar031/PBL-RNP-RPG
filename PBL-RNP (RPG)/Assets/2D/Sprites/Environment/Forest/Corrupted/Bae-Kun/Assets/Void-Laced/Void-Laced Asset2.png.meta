@@ -1,0 +1,1586 @@
+fileFormatVersion: 2
+guid: d8e8496f7ec393846b9a1814c7514579
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7563977155737991165
+    second: Void-Laced Asset2_0
+  - first:
+      213: -991279881971681119
+    second: Void-Laced Asset2_1
+  - first:
+      213: 4173196388329155700
+    second: Void-Laced Asset2_2
+  - first:
+      213: 1985141672510757384
+    second: Void-Laced Asset2_3
+  - first:
+      213: -1537189878134168829
+    second: Void-Laced Asset2_4
+  - first:
+      213: 1164188712942764318
+    second: Void-Laced Asset2_5
+  - first:
+      213: -5485499172013325282
+    second: Void-Laced Asset2_6
+  - first:
+      213: 2408137950421354985
+    second: Void-Laced Asset2_7
+  - first:
+      213: -4320951491637243053
+    second: Void-Laced Asset2_8
+  - first:
+      213: 6330992791988950433
+    second: Void-Laced Asset2_9
+  - first:
+      213: -1534684720201230057
+    second: Void-Laced Asset2_10
+  - first:
+      213: -1775272536697785380
+    second: Void-Laced Asset2_11
+  - first:
+      213: 584693389358978785
+    second: Void-Laced Asset2_12
+  - first:
+      213: 3419771515988203366
+    second: Void-Laced Asset2_13
+  - first:
+      213: 550593183390400716
+    second: Void-Laced Asset2_14
+  - first:
+      213: 4116303212557213435
+    second: Void-Laced Asset2_15
+  - first:
+      213: 2600657185230726966
+    second: Void-Laced Asset2_16
+  - first:
+      213: -4644779995937336901
+    second: Void-Laced Asset2_17
+  - first:
+      213: 712195942446007175
+    second: Void-Laced Asset2_18
+  - first:
+      213: 7725888276028328808
+    second: Void-Laced Asset2_19
+  - first:
+      213: 2295519365650569510
+    second: Void-Laced Asset2_20
+  - first:
+      213: -7276085677976612108
+    second: Void-Laced Asset2_21
+  - first:
+      213: -8240115004521700568
+    second: Void-Laced Asset2_22
+  - first:
+      213: -4017276614335009747
+    second: Void-Laced Asset2_23
+  - first:
+      213: -367633766575763339
+    second: Void-Laced Asset2_24
+  - first:
+      213: 2323980772859423390
+    second: Void-Laced Asset2_25
+  - first:
+      213: 3506186698671804807
+    second: Void-Laced Asset2_26
+  - first:
+      213: -8259989150329331971
+    second: Void-Laced Asset2_27
+  - first:
+      213: -3030850745142044157
+    second: Void-Laced Asset2_28
+  - first:
+      213: -2631642376411615245
+    second: Void-Laced Asset2_29
+  - first:
+      213: 6950626674089704860
+    second: Void-Laced Asset2_30
+  - first:
+      213: 1372673737904559200
+    second: Void-Laced Asset2_31
+  - first:
+      213: -8670559730943361600
+    second: Void-Laced Asset2_32
+  - first:
+      213: -4205052671405679483
+    second: Void-Laced Asset2_33
+  - first:
+      213: -8386916608282400114
+    second: Void-Laced Asset2_34
+  - first:
+      213: -8949749528890114874
+    second: Void-Laced Asset2_35
+  - first:
+      213: -4174985898348914609
+    second: Void-Laced Asset2_36
+  - first:
+      213: -663635305062364798
+    second: Void-Laced Asset2_37
+  - first:
+      213: 3905931110034669866
+    second: Void-Laced Asset2_38
+  - first:
+      213: -6193718593466128320
+    second: Void-Laced Asset2_39
+  - first:
+      213: -237068297631058851
+    second: Void-Laced Asset2_40
+  - first:
+      213: -3956313432236963627
+    second: Void-Laced Asset2_41
+  - first:
+      213: -2388735158682714211
+    second: Void-Laced Asset2_42
+  - first:
+      213: 1200716636892119035
+    second: Void-Laced Asset2_43
+  - first:
+      213: -5125820667339180034
+    second: Void-Laced Asset2_44
+  - first:
+      213: 3052726001072049131
+    second: Void-Laced Asset2_45
+  - first:
+      213: -7480070870284559749
+    second: Void-Laced Asset2_46
+  - first:
+      213: -3433553149972459076
+    second: Void-Laced Asset2_47
+  - first:
+      213: 4648371127882922214
+    second: Void-Laced Asset2_48
+  - first:
+      213: 2345646251009016039
+    second: Void-Laced Asset2_49
+  - first:
+      213: 6456113403056818222
+    second: Void-Laced Asset2_50
+  - first:
+      213: -7574934560105868557
+    second: Void-Laced Asset2_51
+  - first:
+      213: 1315331234209045863
+    second: Void-Laced Asset2_52
+  - first:
+      213: 1461162883179232733
+    second: Void-Laced Asset2_53
+  - first:
+      213: 7399451855604950694
+    second: Void-Laced Asset2_54
+  - first:
+      213: -4351900504350104933
+    second: Void-Laced Asset2_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Void-Laced Asset2_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 403
+        width: 126
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 308411f3ada570790800000000000000
+      internalID: -7563977155737991165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_1
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 396
+        width: 122
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8361a03344e32f0800000000000000
+      internalID: -991279881971681119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_2
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 403
+        width: 93
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c6d40310c2ae930800000000000000
+      internalID: 4173196388329155700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_3
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 405
+        width: 77
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a14da55d3ac8b10800000000000000
+      internalID: 1985141672510757384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_4
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 297
+        width: 137
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303ac7143fdcaaae0800000000000000
+      internalID: -1537189878134168829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_5
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 292
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11097e5777082010800000000000000
+      internalID: 1164188712942764318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_6
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 283
+        width: 106
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14427401979fd3b0800000000000000
+      internalID: -5485499172013325282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_7
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 284
+        width: 101
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9800105bc6b6120800000000000000
+      internalID: 2408137950421354985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_8
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 280
+        width: 95
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35394410385e804c0800000000000000
+      internalID: -4320951491637243053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 251
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a55f0ab6643cd750800000000000000
+      internalID: 6330992791988950433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_10
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 250
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7199f2ac064b3bae0800000000000000
+      internalID: -1534684720201230057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_11
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 259
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd33f9e9807fc57e0800000000000000
+      internalID: -1775272536697785380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_12
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 258
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6d24f2a8f3d1800800000000000000
+      internalID: 584693389358978785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_13
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 258
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667d9773318757f20800000000000000
+      internalID: 3419771515988203366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_14
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 255
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc08cb7459914a700800000000000000
+      internalID: 550593183390400716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_15
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 252
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe954476fb002930800000000000000
+      internalID: 4116303212557213435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_16
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 255
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637ae3c5ee3671420800000000000000
+      internalID: 2600657185230726966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_17
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 247
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb1905ae33d6a8fb0800000000000000
+      internalID: -4644779995937336901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_18
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 251
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78308ffaf6a32e900800000000000000
+      internalID: 712195942446007175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_19
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 249
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b060b147ed73b60800000000000000
+      internalID: 7725888276028328808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_20
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 250
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629d1ac63b25bdf10800000000000000
+      internalID: 2295519365650569510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_21
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 264
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f295e050a6260b90800000000000000
+      internalID: -7276085677976612108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_22
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 254
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8232e17bf0b35ad80800000000000000
+      internalID: -8240115004521700568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_23
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 249
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ce3162434cf38c0800000000000000
+      internalID: -4017276614335009747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_24
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 256
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57010df7907e5eaf0800000000000000
+      internalID: -367633766575763339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 31
+        width: 95
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9aaf1f2330704020800000000000000
+      internalID: 2323980772859423390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_26
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 218
+        width: 51
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7815882d93a78a030800000000000000
+      internalID: 3506186698671804807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_27
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 239
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe1a0e81af9e5d80800000000000000
+      internalID: -8259989150329331971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_28
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 224
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a94903e4140f5d0800000000000000
+      internalID: -3030850745142044157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_29
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 222
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ffee12a3378a7bd0800000000000000
+      internalID: -2631642376411615245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_30
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 219
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9db8735226957060800000000000000
+      internalID: 6950626674089704860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_31
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 233
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0641f4ced77bc0310800000000000000
+      internalID: 1372673737904559200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_32
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 217
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd70510ddbfba780800000000000000
+      internalID: -8670559730943361600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_33
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 232
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c9e0befd6a4a5c0800000000000000
+      internalID: -4205052671405679483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_34
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 237
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ae082d7cfab9b80800000000000000
+      internalID: -8386916608282400114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_35
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 237
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ccf8c5a83a1cc380800000000000000
+      internalID: -8949749528890114874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_36
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 219
+        width: 47
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48d5aa02787f06c0800000000000000
+      internalID: -4174985898348914609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_37
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 228
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2898955c43b4ac6f0800000000000000
+      internalID: -663635305062364798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_38
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 93
+        width: 114
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2183ca66a7a43630800000000000000
+      internalID: 3905931110034669866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_39
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 222
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04828b541cd7b0aa0800000000000000
+      internalID: -6193718593466128320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_40
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 219
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54b13ca3a3c5bcf0800000000000000
+      internalID: -237068297631058851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_41
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 219
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8c86315e95819c0800000000000000
+      internalID: -3956313432236963627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_42
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 219
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ffa3c770289ded0800000000000000
+      internalID: -2388735158682714211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_43
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 221
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff3bd96b6dc9a010800000000000000
+      internalID: 1200716636892119035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_44
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 223
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef774e4c24d6dd8b0800000000000000
+      internalID: -5125820667339180034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_45
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 0
+        width: 182
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb8f7abf167d5a20800000000000000
+      internalID: 3052726001072049131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_46
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 189
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a11f1bc23713890800000000000000
+      internalID: -7480070870284559749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_47
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 211
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb1d7721a919950d0800000000000000
+      internalID: -3433553149972459076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_48
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 173
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e8b4a5a9e4528040800000000000000
+      internalID: 4648371127882922214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_49
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 124
+        width: 69
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e08e1866d86d8020800000000000000
+      internalID: 2345646251009016039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_50
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 92
+        width: 107
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2807d22fe8b89950800000000000000
+      internalID: 6456113403056818222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_51
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 94
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f25f0cb62d60e690800000000000000
+      internalID: -7574934560105868557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_52
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 218
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d9101e9cef04210800000000000000
+      internalID: 1315331234209045863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_53
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 64
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd32e296e7174410800000000000000
+      internalID: 1461162883179232733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_54
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 32
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a620f9324220b660800000000000000
+      internalID: 7399451855604950694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Void-Laced Asset2_55
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 34
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b926e547c81fa93c0800000000000000
+      internalID: -4351900504350104933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Void-Laced Asset2_0: -7563977155737991165
+      Void-Laced Asset2_1: -991279881971681119
+      Void-Laced Asset2_10: -1534684720201230057
+      Void-Laced Asset2_11: -1775272536697785380
+      Void-Laced Asset2_12: 584693389358978785
+      Void-Laced Asset2_13: 3419771515988203366
+      Void-Laced Asset2_14: 550593183390400716
+      Void-Laced Asset2_15: 4116303212557213435
+      Void-Laced Asset2_16: 2600657185230726966
+      Void-Laced Asset2_17: -4644779995937336901
+      Void-Laced Asset2_18: 712195942446007175
+      Void-Laced Asset2_19: 7725888276028328808
+      Void-Laced Asset2_2: 4173196388329155700
+      Void-Laced Asset2_20: 2295519365650569510
+      Void-Laced Asset2_21: -7276085677976612108
+      Void-Laced Asset2_22: -8240115004521700568
+      Void-Laced Asset2_23: -4017276614335009747
+      Void-Laced Asset2_24: -367633766575763339
+      Void-Laced Asset2_25: 2323980772859423390
+      Void-Laced Asset2_26: 3506186698671804807
+      Void-Laced Asset2_27: -8259989150329331971
+      Void-Laced Asset2_28: -3030850745142044157
+      Void-Laced Asset2_29: -2631642376411615245
+      Void-Laced Asset2_3: 1985141672510757384
+      Void-Laced Asset2_30: 6950626674089704860
+      Void-Laced Asset2_31: 1372673737904559200
+      Void-Laced Asset2_32: -8670559730943361600
+      Void-Laced Asset2_33: -4205052671405679483
+      Void-Laced Asset2_34: -8386916608282400114
+      Void-Laced Asset2_35: -8949749528890114874
+      Void-Laced Asset2_36: -4174985898348914609
+      Void-Laced Asset2_37: -663635305062364798
+      Void-Laced Asset2_38: 3905931110034669866
+      Void-Laced Asset2_39: -6193718593466128320
+      Void-Laced Asset2_4: -1537189878134168829
+      Void-Laced Asset2_40: -237068297631058851
+      Void-Laced Asset2_41: -3956313432236963627
+      Void-Laced Asset2_42: -2388735158682714211
+      Void-Laced Asset2_43: 1200716636892119035
+      Void-Laced Asset2_44: -5125820667339180034
+      Void-Laced Asset2_45: 3052726001072049131
+      Void-Laced Asset2_46: -7480070870284559749
+      Void-Laced Asset2_47: -3433553149972459076
+      Void-Laced Asset2_48: 4648371127882922214
+      Void-Laced Asset2_49: 2345646251009016039
+      Void-Laced Asset2_5: 1164188712942764318
+      Void-Laced Asset2_50: 6456113403056818222
+      Void-Laced Asset2_51: -7574934560105868557
+      Void-Laced Asset2_52: 1315331234209045863
+      Void-Laced Asset2_53: 1461162883179232733
+      Void-Laced Asset2_54: 7399451855604950694
+      Void-Laced Asset2_55: -4351900504350104933
+      Void-Laced Asset2_6: -5485499172013325282
+      Void-Laced Asset2_7: 2408137950421354985
+      Void-Laced Asset2_8: -4320951491637243053
+      Void-Laced Asset2_9: 6330992791988950433
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

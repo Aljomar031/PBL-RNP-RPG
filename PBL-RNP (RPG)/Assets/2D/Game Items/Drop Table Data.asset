@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae156cb0c1451e34cafb803ca9358597, type: 3}
+  m_Name: Drop Table Data
+  m_EditorClassIdentifier: Assembly-CSharp::Revitalization.Items.DropTableData
+  dropTableName: Standard Stage Loot Table
+  lootPools:
+  - rarity: 1
+    possibleItems:
+    - {fileID: 11400000, guid: 31e0386ec4042f0468e3af02497b46da, type: 2}
+    - {fileID: 11400000, guid: 2ed4b8b6ab71524409c5b425fce6710c, type: 2}
+    - {fileID: 11400000, guid: bc92447a1c31b6e478d3f2f31db2362e, type: 2}
+    - {fileID: 11400000, guid: 9311f508e0ce69c44b062e711d9d8609, type: 2}
+    - {fileID: 11400000, guid: ab0396d011d28ac4b8933040810fbf05, type: 2}
+  - rarity: 2
+    possibleItems:
+    - {fileID: 11400000, guid: ae187b7d688526949b9c10fb28f7baee, type: 2}
+    - {fileID: 11400000, guid: 862fbc36fc3a0a2488a8f03859d005da, type: 2}
+    - {fileID: 11400000, guid: cfad0669e4246634eb68796295103a69, type: 2}
+    - {fileID: 11400000, guid: d3677c197c7ff3846b32500c6ada7803, type: 2}
+    - {fileID: 11400000, guid: 27b8aa1e3b7d2da43bbebd938c2e44ad, type: 2}
+  - rarity: 3
+    possibleItems:
+    - {fileID: 11400000, guid: 546f2398714d06d448ecf9878415cff0, type: 2}
+    - {fileID: 11400000, guid: a2d7c1c7a5304d6468955ab842a7eeae, type: 2}
+    - {fileID: 11400000, guid: 0536254b15307684c8ddc3443fc0434b, type: 2}
+    - {fileID: 11400000, guid: 93d14b5dfa38e7746a161d5f624e34e9, type: 2}
+    - {fileID: 11400000, guid: 6f7056f08629e71459058968a4c91384, type: 2}
+  - rarity: 4
+    possibleItems:
+    - {fileID: 11400000, guid: 43edd15f101a6eb4aafc7aac4cf5b230, type: 2}
+    - {fileID: 11400000, guid: e7de3cc902f8e3748b8c04aa60e697f6, type: 2}
+    - {fileID: 11400000, guid: fd07963b4c9fde74394286c2410feab2, type: 2}
+    - {fileID: 11400000, guid: d175021a82b85f04ca7d55c93866a223, type: 2}
+    - {fileID: 11400000, guid: 900bb541dd3ee5a4d95dafddbbf03cdf, type: 2}
+  - rarity: 5
+    possibleItems:
+    - {fileID: 11400000, guid: b8c4e1dba0236c4408632c5cb1cca361, type: 2}
+    - {fileID: 11400000, guid: 4f98becc86207004ba573023b6e1d76c, type: 2}
+    - {fileID: 11400000, guid: 60870a4244367a449abd2253eecf37ba, type: 2}
+    - {fileID: 11400000, guid: 7006bdfba48b29842bece10644a8f282, type: 2}
+    - {fileID: 11400000, guid: 27b8057160f77db4b929d9d2d0ee48e3, type: 2}
+  uncommonChance: 0.333
+  uncommonBonusChance: 0.4
+  rareChance: 0.2
+  rareBonusChance: 0.3
+  epicChance: 0.1
+  epicBonusChance: 0.2
+  legendaryChance: 0.05
+  legendaryBonusChance: 0.1

@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6fcfaa4ee5fd894ab3cbe80f4aff3fb, type: 3}
+  m_Name: Jomaral General Stock
+  m_EditorClassIdentifier: Assembly-CSharp::Revitalization.Items.MerchantShopData
+  merchantId: jomaral_general
+  merchantName: JOMARAL'S GOODS
+  canSellItems: 1
+  restockSeconds: 300
+  equipmentPool:
+  - {fileID: 11400000, guid: 9311f508e0ce69c44b062e711d9d8609, type: 2}
+  - {fileID: 11400000, guid: 6f7056f08629e71459058968a4c91384, type: 2}
+  - {fileID: 11400000, guid: 27b8aa1e3b7d2da43bbebd938c2e44ad, type: 2}
+  - {fileID: 11400000, guid: cfad0669e4246634eb68796295103a69, type: 2}
+  consumablePool:
+  - {fileID: 11400000, guid: 0d12b9cb637dc9f45a8aa54f8c22346f, type: 2}
+  - {fileID: 11400000, guid: f7fdb4d70c248bc499f12a024727e699, type: 2}
+  - {fileID: 11400000, guid: 622e155840e012b49be21a9cc63e9546, type: 2}
+  - {fileID: 11400000, guid: 618e7cf601b2c6a49b8f6a9420396dce, type: 2}
+  - {fileID: 11400000, guid: 443aafe5b5fbf4d4b9fec117e8b31f20, type: 2}
+  - {fileID: 11400000, guid: ff5f5cd06febef244ac394058f2e67e5, type: 2}
+  - {fileID: 11400000, guid: 87c7d8bfa3032934799aa111952022c3, type: 2}
+  - {fileID: 11400000, guid: 81f9eb08ec737d4479817620674ddca8, type: 2}
+  - {fileID: 11400000, guid: d86c6ad80d022864ab889fe452717175, type: 2}
+  - {fileID: 11400000, guid: f9643659c5191a940a2c62e14a03fae7, type: 2}
+  - {fileID: 11400000, guid: c7645288364ea404e9dff70345bdf0ef, type: 2}
+  - {fileID: 11400000, guid: 8be3eecabc52e2746b1885f32746435e, type: 2}
+  - {fileID: 11400000, guid: 46a046ce40f0cb045a1df88b6427aa55, type: 2}
+  - {fileID: 11400000, guid: 9e0146ee9b3b2c34894c672ad12bc17e, type: 2}
+  - {fileID: 11400000, guid: abb331f038174e04fa4cfa6cd0312743, type: 2}
+  - {fileID: 11400000, guid: a284057c3417d034bbf2bcbdc8b3c5c9, type: 2}
+  stockRules:
+  - rarity: 1
+    itemCount: 5
+    startingQuantity: 5
+    itemAppearanceChance: 1
+    bonusQuantityChance: 0.2
+    bonusQuantityMin: 6
+    bonusQuantityMax: 10
+  - rarity: 2
+    itemCount: 3
+    startingQuantity: 3
+    itemAppearanceChance: 1
+    bonusQuantityChance: 0.15
+    bonusQuantityMin: 4
+    bonusQuantityMax: 6
+  - rarity: 3
+    itemCount: 1
+    startingQuantity: 1
+    itemAppearanceChance: 1
+    bonusQuantityChance: 0.1
+    bonusQuantityMin: 2
+    bonusQuantityMax: 4
+  - rarity: 4
+    itemCount: 1
+    startingQuantity: 1
+    itemAppearanceChance: 0.1
+    bonusQuantityChance: 0
+    bonusQuantityMin: 1
+    bonusQuantityMax: 1
+  - rarity: 5
+    itemCount: 1
+    startingQuantity: 1
+    itemAppearanceChance: 0.05
+    bonusQuantityChance: 0
+    bonusQuantityMin: 1
+    bonusQuantityMax: 1

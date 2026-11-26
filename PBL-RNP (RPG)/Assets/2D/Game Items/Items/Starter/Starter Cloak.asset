@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c4a988aa1694514f8d6e76bf1b817ae, type: 3}
+  m_Name: Starter Cloak
+  m_EditorClassIdentifier: Assembly-CSharp::Revitalization.Items.ItemData
+  itemId: 006
+  itemName: Starter Cloak
+  description: Oclarius's starting cloak. Adds 1 Armor (AR) and 1 Magic Resist (MR).
+  icon: {fileID: 21300000, guid: 7437aa0b77094266ba3a7bacb6d76a4a, type: 3}
+  type: 1
+  rarity: 0
+  bonusAD: 0
+  bonusAP: 0
+  bonusAR: 1
+  bonusMR: 1
+  bonusSpeed: 0
+  bonusMaxMana: 0
+  bonusManaRegen: 0
+  bonusHealPct: 0
+  damageReflectPct: 0
+  appliesGrievousWoundsOnHit: 0
+  appliesGrievousWoundsWhenHit: 0
+  grievousWoundsCutPct: 0.4
+  statusDurationTurns: 2
