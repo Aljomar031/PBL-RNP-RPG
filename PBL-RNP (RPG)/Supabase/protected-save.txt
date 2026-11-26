@@ -1,0 +1,318 @@
+const encoder = new TextEncoder();
+const corsHeaders = {
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Headers": "authorization, apikey, content-type",
+  "Access-Control-Allow-Methods": "POST, OPTIONS",
+};
+
+const supabaseUrl = Deno.env.get("SUPABASE_URL")!;
+const secretKeys = JSON.parse(
+  Deno.env.get("SUPABASE_SECRET_KEYS")!
+);
+const databaseKey = secretKeys["default"] as string;
+
+function jsonResponse(body: unknown, status = 200) {
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: { ...corsHeaders, "Content-Type": "application/json" },
+  });
+}
+
+function fromBase64(value: string): Uint8Array {
+  return Uint8Array.from(atob(value), (character) => character.charCodeAt(0));
+}
+
+function toBase64(bytes: Uint8Array): string {
+  let binary = "";
+  for (const byte of bytes) binary += String.fromCharCode(byte);
+  return btoa(binary);
+}
+
+function getSecretBytes(name: string): Uint8Array {
+  const value = Deno.env.get(name);
+  if (!value) throw new Error(`Missing function secret: ${name}`);
+
+  const bytes = fromBase64(value);
+  if (bytes.length !== 32) {
+    throw new Error(`${name} must decode to exactly 32 bytes.`);
+  }
+
+  return bytes;
+}
+
+function databaseHeaders(extra: Record<string, string> = {}) {
+  return {
+    apikey: databaseKey,
+    "Content-Type": "application/json",
+    ...extra,
+  };
+}
+
+// The signature binds the encrypted save to its owner and slot.
+function signatureText(
+  userId: string,
+  slot: number,
+  iv: string,
+  ciphertext: string,
+) {
+  return `v1\n${userId}\n${slot}\n${iv}\n${ciphertext}`;
+}
+
+async function encryptSave(
+  saveData: Record<string, unknown>,
+  userId: string,
+  slot: number,
+) {
+  const aesKey = await crypto.subtle.importKey(
+    "raw",
+    getSecretBytes("SAVE_AES_KEY_B64"),
+    { name: "AES-CBC" },
+    false,
+    ["encrypt"],
+  );
+
+  const hmacKey = await crypto.subtle.importKey(
+    "raw",
+    getSecretBytes("SAVE_HMAC_KEY_B64"),
+    { name: "HMAC", hash: "SHA-256" },
+    false,
+    ["sign"],
+  );
+
+  const iv = crypto.getRandomValues(new Uint8Array(16));
+  const plainBytes = encoder.encode(JSON.stringify(saveData));
+
+  const encrypted = await crypto.subtle.encrypt(
+    { name: "AES-CBC", iv },
+    aesKey,
+    plainBytes,
+  );
+
+  const ivBase64 = toBase64(iv);
+  const ciphertextBase64 = toBase64(new Uint8Array(encrypted));
+
+  const signature = await crypto.subtle.sign(
+    "HMAC",
+    hmacKey,
+    encoder.encode(
+      signatureText(userId, slot, ivBase64, ciphertextBase64),
+    ),
+  );
+
+  return {
+    crypto_version: 1,
+    iv: ivBase64,
+    ciphertext: ciphertextBase64,
+    hmac: toBase64(new Uint8Array(signature)),
+  };
+}
+
+async function verifyAndDecrypt(
+  envelope: Record<string, unknown>,
+  userId: string,
+  slot: number,
+) {
+  if (
+    envelope.crypto_version !== 1 ||
+    typeof envelope.iv !== "string" ||
+    typeof envelope.ciphertext !== "string" ||
+    typeof envelope.hmac !== "string"
+  ) {
+    throw new Error("This save is not protected or uses an unsupported version.");
+  }
+
+  const hmacKey = await crypto.subtle.importKey(
+    "raw",
+    getSecretBytes("SAVE_HMAC_KEY_B64"),
+    { name: "HMAC", hash: "SHA-256" },
+    false,
+    ["verify"],
+  );
+
+  const valid = await crypto.subtle.verify(
+    "HMAC",
+    hmacKey,
+    fromBase64(envelope.hmac),
+    encoder.encode(
+      signatureText(
+        userId,
+        slot,
+        envelope.iv,
+        envelope.ciphertext,
+      ),
+    ),
+  );
+
+  if (!valid) throw new Error("Save signature is invalid.");
+
+  // Verify the HMAC before attempting decryption.
+  const aesKey = await crypto.subtle.importKey(
+    "raw",
+    getSecretBytes("SAVE_AES_KEY_B64"),
+    { name: "AES-CBC" },
+    false,
+    ["decrypt"],
+  );
+
+  const decrypted = await crypto.subtle.decrypt(
+    {
+      name: "AES-CBC",
+      iv: fromBase64(envelope.iv),
+    },
+    aesKey,
+    fromBase64(envelope.ciphertext),
+  );
+
+  return JSON.parse(new TextDecoder().decode(decrypted));
+}
+
+Deno.serve(async (request) => {
+  if (request.method === "OPTIONS") {
+    return new Response("ok", { headers: corsHeaders });
+  }
+
+  if (request.method !== "POST") {
+    return jsonResponse({ error: "Use POST." }, 405);
+  }
+
+  try {
+    // Confirm that the Supabase access token belongs to a signed-in user.
+    const authorization = request.headers.get("Authorization");
+    const apiKey = request.headers.get("apikey");
+
+    if (!authorization || !apiKey) {
+      return jsonResponse({ error: "Missing login headers." }, 401);
+    }
+
+    const userResponse = await fetch(`${supabaseUrl}/auth/v1/user`, {
+      headers: { Authorization: authorization, apikey: apiKey },
+    });
+
+    if (!userResponse.ok) {
+      return jsonResponse({ error: "Supabase session is invalid." }, 401);
+    }
+
+    const user = await userResponse.json();
+    const userId = user.id as string;
+
+    const body = await request.json();
+    const action = body.action as string;
+
+    if (action === "list") {
+      const url =
+        `${supabaseUrl}/rest/v1/game_saves` +
+        `?select=slot_number,saved_at` +
+        `&user_id=eq.${encodeURIComponent(userId)}`;
+
+      const response = await fetch(url, {
+        headers: databaseHeaders(),
+      });
+
+      if (!response.ok) {
+        return jsonResponse({ error: await response.text() }, 500);
+      }
+
+      return jsonResponse({ ok: true, slots: await response.json() });
+    }
+
+    const slot = Number(body.slot_number);
+    if (!Number.isInteger(slot) || slot < 1 || slot > 6) {
+      return jsonResponse({ error: "Slot must be from 1 to 6." }, 400);
+    }
+
+    if (action === "save") {
+      const saveRow = body.save_row;
+      const saveData = saveRow?.save_data;
+
+      if (
+        !saveData ||
+        typeof saveData !== "object" ||
+        typeof saveData.version !== "number" ||
+        !Number.isInteger(saveData.version) ||
+        ![1, 2, 3].includes(saveData.version) ||
+        typeof saveData.sceneName !== "string" ||
+        saveData.sceneName.trim().length === 0
+      ) {
+        return jsonResponse({ error: "Save data is missing required fields or uses an unsupported version." }, 400);
+      }
+
+      const savedAt = new Date().toISOString();
+      const protectedData = await encryptSave(saveData, userId, slot);
+
+      const databaseRow = {
+        user_id: userId,
+        slot_number: slot,
+        saved_at: savedAt,
+        scene_name: saveData.sceneName,
+        save_version: saveData.version,
+        save_data: protectedData,
+      };
+
+      const url =
+        `${supabaseUrl}/rest/v1/game_saves` +
+        "?on_conflict=user_id,slot_number";
+
+      const response = await fetch(url, {
+        method: "POST",
+        headers: databaseHeaders({
+          Prefer: "resolution=merge-duplicates,return=minimal",
+        }),
+        body: JSON.stringify(databaseRow),
+      });
+
+      if (!response.ok) {
+        return jsonResponse({ error: await response.text() }, 500);
+      }
+
+      return jsonResponse({ ok: true, saved_at: savedAt });
+    }
+
+    if (action === "load") {
+      const url =
+        `${supabaseUrl}/rest/v1/game_saves` +
+        `?select=slot_number,saved_at,save_data` +
+        `&user_id=eq.${encodeURIComponent(userId)}` +
+        `&slot_number=eq.${slot}&limit=1`;
+
+      const response = await fetch(url, {
+        headers: databaseHeaders(),
+      });
+
+      if (!response.ok) {
+        return jsonResponse({ error: await response.text() }, 500);
+      }
+
+      const rows = await response.json();
+      if (!rows || rows.length === 0) {
+        return jsonResponse({ ok: true, save_row: null });
+      }
+
+      const row = rows[0];
+      const saveData = await verifyAndDecrypt(
+        row.save_data,
+        userId,
+        slot,
+      );
+
+      return jsonResponse({
+        ok: true,
+        save_row: {
+          user_id: userId,
+          slot_number: slot,
+          saved_at: row.saved_at,
+          scene_name: saveData.sceneName,
+          save_version: saveData.version,
+          save_data: saveData,
+        },
+      });
+    }
+
+    return jsonResponse({ error: "Unknown action." }, 400);
+  } catch (error) {
+    console.error("protected-save error:", error);
+    return jsonResponse(
+      { error: error instanceof Error ? error.message : "Request failed." },
+      400,
+    );
+  }
+});
